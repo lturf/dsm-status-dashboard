@@ -55,4 +55,4 @@ jobs:
           git diff --staged --quiet && exit 0
           git commit -m "Update status.json"
           # The daily link scan may have pushed links.json in the meantime.
-          git pull --rebase && git push
+          git pull --rebase --autostash && git push
