@@ -39,6 +39,12 @@
   background: rgba(255, 255, 255, 0.07);
 }
 
+.card-link {
+  display: block;
+  color: inherit;
+  text-decoration: none;
+}
+
 .status-card.up {
   border-color: rgba(2, 195, 255, 0.05);
 }
@@ -193,4 +199,110 @@
 
 .footer-link a:hover {
   text-decoration: underline;
+}
+
+
+/* Broken-link scan (CTF-413) */
+
+.links-meta {
+  margin: 12px 0 0;
+  padding-top: 12px;
+  border-top: 1px solid rgba(255, 255, 255, 0.08);
+  color: #888;
+  font-size: 12px;
+}
+
+.links-ok {
+  color: rgba(2, 195, 255, 0.7);
+}
+
+.broken-links {
+  margin: 12px 0 0;
+  padding-top: 12px;
+  border-top: 1px solid rgba(255, 255, 255, 0.08);
+  font-size: 13px;
+  cursor: default;
+}
+
+.broken-links summary {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: 4px 12px;
+  cursor: pointer;
+  list-style: none;
+}
+
+.broken-links summary::-webkit-details-marker {
+  display: none;
+}
+
+.broken-count {
+  color: #ffb547;
+  font-weight: 600;
+}
+
+.broken-count::before {
+  content: "▸ ";
+  display: inline-block;
+  transition: transform 0.15s ease;
+}
+
+.broken-links[open] .broken-count::before {
+  content: "▾ ";
+}
+
+.links-meta-inline {
+  color: #888;
+  font-size: 12px;
+}
+
+.broken-links ul {
+  list-style: none;
+  margin: 10px 0 0;
+  padding: 0;
+  max-height: 260px;
+  overflow-y: auto;
+}
+
+.broken-links li {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+  padding: 8px 0;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.05);
+}
+
+.broken-links li:last-child {
+  border-bottom: none;
+}
+
+.broken-links a {
+  color: inherit;
+}
+
+.broken-url {
+  word-break: break-all;
+  color: rgba(255, 255, 255, 0.9) !important;
+}
+
+.broken-reason {
+  color: #ffb547;
+  font-size: 12px;
+}
+
+.found-on {
+  color: #888;
+  font-size: 12px;
+  word-break: break-all;
+}
+
+.found-on a:hover,
+.broken-url:hover {
+  color: #02c3ff !important;
+}
+
+.summary-links {
+  color: #ffb547;
 }

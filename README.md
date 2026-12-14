@@ -42,6 +42,7 @@ https://lturf.github.io/dsm-status-dashboard/
 3. Results are displayed on the live dashboard.
 4. If a site goes down, a Slack alert is sent automatically.
 5. If a site comes back online, a recovery alert is sent automatically.
+6. Once a day, a separate broken-link scan crawls every site and reports broken links on the dashboard and in Slack.
 
 
 
@@ -67,6 +68,37 @@ Example recovery alert:
 
 
 
+## Broken Link Scan
+
+A daily GitHub Actions workflow (`.github/workflows/check-links.yml`, runs at about 5:17 AM Eastern) runs `check-links.js`, which:
+
+* crawls each site in `sites.json`, following internal links (up to 200 pages per site)
+* checks every internal page link, image and file (PDFs, downloads, etc.) it finds
+* treats 404s, other 4xx errors, 5xx errors and timeouts as broken (401/403/429 are ignored, since they usually mean bot protection or a login page)
+* re-checks anything broken once before reporting it, to filter out blips
+* skips admin, cart, checkout, account and feed URLs
+* writes results to `links.json`, which the dashboard shows on each site card
+* sends a Slack alert only for links that are **newly** broken since the previous scan
+
+External links are not checked. If a site's homepage is down, the link scan skips it (the uptime check already alerts on that).
+
+The scan can be run on demand from the repo's **Actions** tab → **Check Broken Links** → **Run workflow**. Results appear on the dashboard after the next status check deploys (within about 10 minutes).
+
+Optional per-site settings in `sites.json`:
+
+```json
+{
+  "name": "Example Website",
+  "url": "https://example.com",
+  "platform": "WordPress",
+  "linkScanMaxPages": 400,
+  "ignoreLinkPatterns": ["/old-promo", "/members-only"],
+  "skipLinkScan": false
+}
+```
+
+
+
 ## Dashboard Features
 
 The dashboard currently includes:
@@ -78,6 +110,7 @@ The dashboard currently includes:
 * hover animations and interactive UI effects
 * responsive glass-style dashboard design
 * Jira request button for adding new monitored sites
+* daily broken-link report on each website card
 
 
 
@@ -115,7 +148,7 @@ After updating the file and pushing changes to GitHub, the dashboard will automa
 
 * GitHub Actions scheduled workflows may occasionally run a few minutes late.
 * Website status updates may take a short time to appear due to GitHub Pages caching.
-* `status.json` files are generated automatically and generally should not be edited manually.
+* `status.json` and `links.json` files are generated automatically and generally should not be edited manually.
 * GitHub Actions scheduling is used as a lightweight monitoring solution and may not always run at exact 10-minute intervals.
 
 
