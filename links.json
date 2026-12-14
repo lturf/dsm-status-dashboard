@@ -1,0 +1,490 @@
+{
+  "checkedAt": "2026-12-14T16:47:54.297Z",
+  "sites": [
+    {
+      "name": "AgroExpo",
+      "url": "https://theagroexpo.com/",
+      "platform": "WordPress",
+      "pagesScanned": 19,
+      "linksChecked": 423,
+      "truncated": false,
+      "broken": [
+        {
+          "url": "https://theagroexpo.com/wp-content/uploads/2024/10/Map-Getting-to-AgroExpo.pdf",
+          "type": "file",
+          "status": 404,
+          "error": "HTTP 404",
+          "foundOn": [
+            "https://theagroexpo.com/location/"
+          ]
+        }
+      ],
+      "durationMs": 44674,
+      "checkedAt": "2026-12-14T16:41:34.351Z"
+    },
+    {
+      "name": "Apparatus Central Repair",
+      "url": "https://apparatuscr.com/",
+      "platform": "MorrisCRM",
+      "pagesScanned": 11,
+      "linksChecked": 11,
+      "truncated": false,
+      "broken": [],
+      "durationMs": 760,
+      "checkedAt": "2026-12-14T16:40:50.566Z"
+    },
+    {
+      "name": "Apple Barrel Cider Mill",
+      "url": "https://ithacashedsales.com/",
+      "platform": "Shopify",
+      "pagesScanned": 113,
+      "linksChecked": 947,
+      "truncated": false,
+      "broken": [
+        {
+          "url": "https://ithacashedsales.com/customer_authentication/login?return_to=%2F&locale=en&ui_hint=full&region_country=US",
+          "type": "page",
+          "status": 406,
+          "error": "HTTP 406",
+          "foundOn": [
+            "https://ithacashedsales.com/"
+          ]
+        },
+        {
+          "url": "https://ithacashedsales.com/customer_authentication/redirect?locale=en&region_country=US",
+          "type": "page",
+          "status": 406,
+          "error": "HTTP 406",
+          "foundOn": [
+            "https://ithacashedsales.com/",
+            "https://ithacashedsales.com/pages/contact",
+            "https://ithacashedsales.com/pages/our-team",
+            "https://ithacashedsales.com/pages/about",
+            "https://ithacashedsales.com/collections/all"
+          ]
+        }
+      ],
+      "durationMs": 101085,
+      "checkedAt": "2026-12-14T16:42:30.892Z"
+    },
+    {
+      "name": "Bellingar Packing",
+      "url": "https://bellingarpacking.com/",
+      "platform": "MorrisCRM",
+      "pagesScanned": 16,
+      "linksChecked": 16,
+      "truncated": false,
+      "broken": [],
+      "durationMs": 1003,
+      "checkedAt": "2026-12-14T16:42:31.895Z"
+    },
+    {
+      "name": "C L Asphalt Maintenance",
+      "url": "https://cl-asphalt.com/",
+      "platform": "MorrisCRM",
+      "pagesScanned": 7,
+      "linksChecked": 7,
+      "truncated": false,
+      "broken": [],
+      "durationMs": 799,
+      "checkedAt": "2026-12-14T16:42:31.692Z"
+    },
+    {
+      "name": "Crooked Tine Ranch",
+      "url": "https://crookedtineranch.com/",
+      "platform": "MorrisCRM",
+      "pagesScanned": 8,
+      "linksChecked": 8,
+      "truncated": false,
+      "broken": [],
+      "durationMs": 1152,
+      "checkedAt": "2026-12-14T16:42:32.045Z"
+    },
+    {
+      "name": "Dave Netti Homes",
+      "url": "https://www.davenettihomes.com/",
+      "platform": "WordPress",
+      "pagesScanned": 9,
+      "linksChecked": 369,
+      "truncated": false,
+      "broken": [],
+      "durationMs": 18101,
+      "checkedAt": "2026-12-14T16:42:50.146Z"
+    },
+    {
+      "name": "Delight Builder Services",
+      "url": "https://delightbuilderservices.com/",
+      "platform": "MorrisCRM",
+      "pagesScanned": 8,
+      "linksChecked": 8,
+      "truncated": false,
+      "broken": [],
+      "durationMs": 1053,
+      "checkedAt": "2026-12-14T16:42:33.099Z"
+    },
+    {
+      "name": "Delight Remodel & Design",
+      "url": "https://delightremodel.com/",
+      "platform": "WordPress",
+      "pagesScanned": 160,
+      "linksChecked": 1452,
+      "truncated": false,
+      "broken": [
+        {
+          "url": "https://delightremodel.com/?page_id=376",
+          "type": "page",
+          "status": 404,
+          "error": "HTTP 404",
+          "foundOn": [
+            "https://delightremodel.com/",
+            "https://delightremodel.com/kitchen-remodeling/",
+            "https://delightremodel.com/bathroom-remodeling/",
+            "https://delightremodel.com/retail-shop-showroom/",
+            "https://delightremodel.com/portfolio/"
+          ]
+        }
+      ],
+      "durationMs": 34121,
+      "checkedAt": "2026-12-14T16:43:06.167Z"
+    },
+    {
+      "name": "Design Squad Media",
+      "url": "https://designsquadmedia.com/",
+      "platform": "WordPress",
+      "pagesScanned": 71,
+      "linksChecked": 266,
+      "truncated": false,
+      "broken": [],
+      "durationMs": 7427,
+      "checkedAt": "2026-12-14T16:43:13.594Z"
+    },
+    {
+      "name": "Doerr Real Estate & Management",
+      "url": "https://www.doerrmanagement.com/",
+      "platform": "WordPress",
+      "pagesScanned": 25,
+      "linksChecked": 106,
+      "truncated": false,
+      "broken": [
+        {
+          "url": "https://doerrmanagement.com/blog",
+          "type": "page",
+          "status": 404,
+          "error": "HTTP 404",
+          "foundOn": [
+            "https://doerrmanagement.com/lost-password/"
+          ]
+        },
+        {
+          "url": "https://doerrmanagement.com/projects",
+          "type": "page",
+          "status": 404,
+          "error": "HTTP 404",
+          "foundOn": [
+            "https://doerrmanagement.com/lost-password/"
+          ]
+        }
+      ],
+      "durationMs": 8430,
+      "checkedAt": "2026-12-14T16:43:14.598Z"
+    },
+    {
+      "name": "Dynamic Outdoor Services",
+      "url": "https://dynamicoutdoorservicesmi.com/",
+      "platform": "MorrisCRM",
+      "pagesScanned": 7,
+      "linksChecked": 7,
+      "truncated": false,
+      "broken": [],
+      "durationMs": 535,
+      "checkedAt": "2026-12-14T16:43:06.703Z"
+    },
+    {
+      "name": "Exclusive Physical Therapy",
+      "url": "https://exclusivept.com/",
+      "platform": "WordPress",
+      "pagesScanned": 70,
+      "linksChecked": 275,
+      "truncated": false,
+      "broken": [
+        {
+          "url": "https://exclusivept.com/location/physical-therapy-lansing-mi/",
+          "type": "page",
+          "status": 404,
+          "error": "HTTP 404",
+          "foundOn": [
+            "https://exclusivept.com/privacy-policy/",
+            "https://exclusivept.com/terms-of-use/"
+          ]
+        }
+      ],
+      "durationMs": 8875,
+      "checkedAt": "2026-12-14T16:43:23.473Z"
+    },
+    {
+      "name": "K Fedewa",
+      "url": "https://kfedewabuilders.com/",
+      "platform": "WordPress",
+      "pagesScanned": 163,
+      "linksChecked": 2026,
+      "truncated": false,
+      "broken": [
+        {
+          "url": "https://kfedewabuilders.com/?page_id=19",
+          "type": "page",
+          "status": 404,
+          "error": "HTTP 404",
+          "foundOn": [
+            "https://kfedewabuilders.com/",
+            "https://kfedewabuilders.com/kitchen-remodels-renovations/",
+            "https://kfedewabuilders.com/windows-and-doors/",
+            "https://kfedewabuilders.com/additions/",
+            "https://kfedewabuilders.com/roofing-and-siding/"
+          ]
+        }
+      ],
+      "durationMs": 151005,
+      "checkedAt": "2026-12-14T16:45:45.604Z"
+    },
+    {
+      "name": "Looking Glass Brewing Company",
+      "url": "https://lookingglassbrewingcompany.com/",
+      "platform": "MorrisCRM",
+      "pagesScanned": 13,
+      "linksChecked": 13,
+      "truncated": false,
+      "broken": [],
+      "durationMs": 4879,
+      "checkedAt": "2026-12-14T16:43:19.478Z"
+    },
+    {
+      "name": "Mid-America Solar",
+      "url": "https://mid-americasolar.com/",
+      "platform": "WordPress",
+      "pagesScanned": 19,
+      "linksChecked": 174,
+      "truncated": false,
+      "broken": [],
+      "durationMs": 4529,
+      "checkedAt": "2026-12-14T16:45:50.133Z"
+    },
+    {
+      "name": "Monroe Asphalt Company",
+      "url": "https://monroeasphalt.com/",
+      "platform": "MorrisCRM",
+      "pagesScanned": 7,
+      "linksChecked": 7,
+      "truncated": false,
+      "broken": [],
+      "durationMs": 640,
+      "checkedAt": "2026-12-14T16:45:46.245Z"
+    },
+    {
+      "name": "MorrisCRM",
+      "url": "https://morriscrm.com/",
+      "platform": "MorrisCRM",
+      "pagesScanned": 17,
+      "linksChecked": 17,
+      "truncated": false,
+      "broken": [],
+      "durationMs": 1200,
+      "checkedAt": "2026-12-14T16:45:46.805Z"
+    },
+    {
+      "name": "Mr. Asphalt",
+      "url": "https://mrasphalt.net/",
+      "platform": "MorrisCRM",
+      "pagesScanned": 39,
+      "linksChecked": 39,
+      "truncated": false,
+      "broken": [],
+      "durationMs": 1967,
+      "checkedAt": "2026-12-14T16:45:52.100Z"
+    },
+    {
+      "name": "Northwoods Whitetails",
+      "url": "https://www.northwoodswhitetails.com/",
+      "platform": "Shopify",
+      "pagesScanned": 89,
+      "linksChecked": 696,
+      "truncated": false,
+      "broken": [],
+      "durationMs": 34553,
+      "checkedAt": "2026-12-14T16:46:24.686Z"
+    },
+    {
+      "name": "Olympian Tool",
+      "url": "https://olympiantool.com/",
+      "platform": "WordPress",
+      "pagesScanned": 16,
+      "linksChecked": 98,
+      "truncated": false,
+      "broken": [],
+      "durationMs": 3734,
+      "checkedAt": "2026-12-14T16:45:53.868Z"
+    },
+    {
+      "name": "Open Door Real Estate & Management",
+      "url": "https://odreintegrity.com/",
+      "platform": "WordPress",
+      "pagesScanned": 13,
+      "linksChecked": 72,
+      "truncated": false,
+      "broken": [],
+      "durationMs": 3888,
+      "checkedAt": "2026-12-14T16:46:28.574Z"
+    },
+    {
+      "name": "Premier Pavements",
+      "url": "https://www.premier-pavements.net/",
+      "platform": "MorrisCRM",
+      "pagesScanned": 9,
+      "linksChecked": 9,
+      "truncated": false,
+      "broken": [],
+      "durationMs": 476,
+      "checkedAt": "2026-12-14T16:46:25.163Z"
+    },
+    {
+      "name": "Quality Solar",
+      "url": "https://qualitysolar.com/",
+      "platform": "WordPress",
+      "pagesScanned": 17,
+      "linksChecked": 79,
+      "truncated": false,
+      "broken": [
+        {
+          "url": "https://qualitysolar.com/contact-us/",
+          "type": "page",
+          "status": 404,
+          "error": "HTTP 404",
+          "foundOn": [
+            "https://qualitysolar.com/"
+          ]
+        }
+      ],
+      "durationMs": 5128,
+      "checkedAt": "2026-12-14T16:46:29.815Z"
+    },
+    {
+      "name": "Redwing Car Wash",
+      "url": "https://redwingcarwash.com/",
+      "platform": "MorrisCRM",
+      "pagesScanned": 5,
+      "linksChecked": 5,
+      "truncated": false,
+      "broken": [],
+      "durationMs": 2532,
+      "checkedAt": "2026-12-14T16:46:32.347Z"
+    },
+    {
+      "name": "RSI Home Improvement",
+      "url": "https://rsihomeimprovement.com/",
+      "platform": "MorrisCRM",
+      "pagesScanned": 27,
+      "linksChecked": 27,
+      "truncated": false,
+      "broken": [],
+      "durationMs": 5943,
+      "checkedAt": "2026-12-14T16:46:35.759Z"
+    },
+    {
+      "name": "Saylor-Beall",
+      "url": "https://www.saylor-beall.com/",
+      "platform": "WordPress",
+      "pagesScanned": 60,
+      "linksChecked": 355,
+      "truncated": false,
+      "broken": [],
+      "durationMs": 9437,
+      "checkedAt": "2026-12-14T16:46:39.254Z"
+    },
+    {
+      "name": "Schneider Concrete",
+      "url": "https://schneiderconcrete.com/",
+      "platform": "MorrisCRM",
+      "pagesScanned": 10,
+      "linksChecked": 10,
+      "truncated": false,
+      "broken": [],
+      "durationMs": 4162,
+      "checkedAt": "2026-12-14T16:46:43.416Z"
+    },
+    {
+      "name": "SFC Exteriors",
+      "url": "https://sfcexteriors.com/",
+      "platform": "MorrisCRM",
+      "pagesScanned": 0,
+      "linksChecked": 0,
+      "truncated": false,
+      "broken": [],
+      "scanError": "Homepage unreachable (HTTP 404)",
+      "checkedAt": "2026-12-14T16:46:39.406Z"
+    },
+    {
+      "name": "Somerset Painting & Home Improvements",
+      "url": "https://somersetpainting.com/",
+      "platform": "WordPress",
+      "pagesScanned": 200,
+      "linksChecked": 479,
+      "truncated": true,
+      "broken": [
+        {
+          "url": "https://somersetpainting.com/about-us",
+          "type": "page",
+          "status": 404,
+          "error": "HTTP 404",
+          "foundOn": [
+            "https://somersetpainting.com/is-name-brand-interior-paint-worth-the-extra-cost/"
+          ]
+        }
+      ],
+      "durationMs": 65746,
+      "checkedAt": "2026-12-14T16:47:45.002Z"
+    },
+    {
+      "name": "Stripe King",
+      "url": "https://stripekingllc.com/",
+      "platform": "MorrisCRM",
+      "pagesScanned": 10,
+      "linksChecked": 10,
+      "truncated": false,
+      "broken": [],
+      "durationMs": 1003,
+      "checkedAt": "2026-12-14T16:47:46.005Z"
+    },
+    {
+      "name": "Twisted Nock Taxidermy",
+      "url": "https://twistednocktaxidermy.com/",
+      "platform": "MorrisCRM",
+      "pagesScanned": 0,
+      "linksChecked": 0,
+      "truncated": false,
+      "broken": [],
+      "scanError": "Homepage unreachable (ENOTFOUND)",
+      "checkedAt": "2026-12-14T16:47:45.054Z"
+    },
+    {
+      "name": "United Solar Solutions",
+      "url": "https://unitedsolarsolutions.com/",
+      "platform": "WordPress",
+      "pagesScanned": 22,
+      "linksChecked": 76,
+      "truncated": false,
+      "broken": [],
+      "durationMs": 5617,
+      "checkedAt": "2026-12-14T16:47:50.620Z"
+    },
+    {
+      "name": "West Property Services",
+      "url": "https://westpropertyservicesmi.com/",
+      "platform": "WordPress",
+      "pagesScanned": 19,
+      "linksChecked": 112,
+      "truncated": false,
+      "broken": [],
+      "durationMs": 3677,
+      "checkedAt": "2026-12-14T16:47:54.297Z"
+    }
+  ]
+}
