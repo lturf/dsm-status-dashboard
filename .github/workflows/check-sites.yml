@@ -28,8 +28,10 @@ jobs:
           SLACK_WEBHOOK_URL: ${{ secrets.SLACK_WEBHOOK_URL }}
         run: node check-sites.js
 
-      - name: Copy status.json to dashboard
-        run: cp status.json dashboard/public/status.json
+      - name: Copy status.json and links.json to dashboard
+        run: |
+          cp status.json dashboard/public/status.json
+          if [ -f links.json ]; then cp links.json dashboard/public/links.json; fi
 
       - name: Install dashboard dependencies
         run: npm install
@@ -50,5 +52,7 @@ jobs:
           git config user.name "github-actions"
           git config user.email "github-actions@github.com"
           git add status.json
-          git diff --staged --quiet || git commit -m "Update status.json"
-          git push
+          git diff --staged --quiet && exit 0
+          git commit -m "Update status.json"
+          # The daily link scan may have pushed links.json in the meantime.
+          git pull --rebase && git push

@@ -1,31 +1,91 @@
 import { useState, useEffect } from "react";
 import "./App.css";
 
-function StatusCard({ site }) {
+function shortPath(url) {
+  try {
+    const u = new URL(url);
+    return decodeURI(u.pathname + u.search) || "/";
+  } catch {
+    return url;
+  }
+}
+
+function BrokenLinks({ linkScan }) {
+  if (!linkScan) return null;
+
+  if (linkScan.scanError) {
+    return <p className="links-meta">Link scan failed: {linkScan.scanError}</p>;
+  }
+
+  const { broken, pagesScanned, checkedAt } = linkScan;
+  const scannedText = `${pagesScanned} page${pagesScanned === 1 ? "" : "s"} scanned ${new Date(checkedAt).toLocaleDateString()}`;
+
+  if (broken.length === 0) {
+    return <p className="links-meta links-ok">No broken links · {scannedText}</p>;
+  }
+
+  return (
+    <details className="broken-links">
+      <summary>
+        <span className="broken-count">
+          {broken.length} broken link{broken.length > 1 ? "s" : ""}
+        </span>
+        <span className="links-meta-inline">{scannedText}</span>
+      </summary>
+      <ul>
+        {broken.map((link) => (
+          <li key={link.url}>
+            <a href={link.url} target="_blank" rel="noopener noreferrer" className="broken-url">
+              {shortPath(link.url)}
+            </a>
+            <span className="broken-reason">
+              {link.type === "file" ? "File · " : ""}
+              {link.error}
+            </span>
+            {link.foundOn.length > 0 && (
+              <span className="found-on">
+                Found on{" "}
+                {link.foundOn.map((page, i) => (
+                  <span key={page}>
+                    {i > 0 && ", "}
+                    <a href={page} target="_blank" rel="noopener noreferrer">
+                      {shortPath(page)}
+                    </a>
+                  </span>
+                ))}
+              </span>
+            )}
+          </li>
+        ))}
+      </ul>
+    </details>
+  );
+}
+
+function StatusCard({ site, linkScan }) {
   const isUp = site.status === "up";
 
   return (
-    <a
-      href={site.url}
-      target="_blank"
-      rel="noopener noreferrer"
-      className={`status-card ${isUp ? "up" : "down"}`}
-    >
-      <div className="card-header">
-        <h2 className="site-name">{site.name}</h2>
-        <span className={`status-label ${isUp ? "online" : "offline"}`}>
-          <span className={`status-dot ${isUp ? "online" : "offline"}`}></span>
-          {isUp ? "Online" : "Down"}
-        </span>
-      </div>
+    <div className={`status-card ${isUp ? "up" : "down"}`}>
+      <a href={site.url} target="_blank" rel="noopener noreferrer" className="card-link">
+        <div className="card-header">
+          <h2 className="site-name">{site.name}</h2>
+          <span className={`status-label ${isUp ? "online" : "offline"}`}>
+            <span className={`status-dot ${isUp ? "online" : "offline"}`}></span>
+            {isUp ? "Online" : "Down"}
+          </span>
+        </div>
 
-      <p className="site-meta">Platform: {site.platform}</p>
-      <p className="site-meta">
-        Response time: {site.responseTime ? `${site.responseTime}ms` : "N/A"}
-      </p>
-      {site.error && <p className="error-text">Error: {site.error}</p>}
-      <p className="time-checked">Last checked: {new Date(site.checkedAt).toLocaleString()}</p>
-    </a>
+        <p className="site-meta">Platform: {site.platform}</p>
+        <p className="site-meta">
+          Response time: {site.responseTime ? `${site.responseTime}ms` : "N/A"}
+        </p>
+        {site.error && <p className="error-text">Error: {site.error}</p>}
+        <p className="time-checked">Last checked: {new Date(site.checkedAt).toLocaleString()}</p>
+      </a>
+
+      <BrokenLinks linkScan={linkScan} />
+    </div>
   );
 }
 
@@ -33,6 +93,7 @@ export default function App() {
   const [sites, setSites] = useState([]);
   const [loading, setLoading] = useState(true);
   const [error, setError] = useState(null);
+  const [linkScans, setLinkScans] = useState({});
 
   useEffect(() => {
     fetch(import.meta.env.BASE_URL + "status.json")
@@ -45,9 +106,23 @@ export default function App() {
         setError(err.message);
         setLoading(false);
       });
+
+    // Daily broken-link scan results. Optional: the dashboard works without them.
+    fetch(import.meta.env.BASE_URL + "links.json")
+      .then((res) => (res.ok ? res.json() : null))
+      .then((data) => {
+        if (!data?.sites) return;
+        setLinkScans(Object.fromEntries(data.sites.map((s) => [s.url, s])));
+      })
+      .catch(() => {});
   }, []);
 
   const downCount = sites.filter((s) => s.status === "down").length;
+  const brokenLinkCount = Object.values(linkScans).reduce(
+    (sum, scan) => sum + (scan.broken?.length || 0),
+    0,
+  );
+  const sitesWithBrokenLinks = Object.values(linkScans).filter((scan) => scan.broken?.length).length;
 
   return (
     <div className={"container"}>
@@ -58,6 +133,13 @@ export default function App() {
           {downCount > 0
             ? `${downCount} site${downCount > 1 ? "s are" : " is"} down`
             : "All sites are online"}
+          {brokenLinkCount > 0 && (
+            <span className="summary-links">
+              {" "}
+              · {brokenLinkCount} broken link{brokenLinkCount > 1 ? "s" : ""} across{" "}
+              {sitesWithBrokenLinks} site{sitesWithBrokenLinks > 1 ? "s" : ""}
+            </span>
+          )}
         </p>
       )}
 
@@ -72,7 +154,7 @@ export default function App() {
             return 0;
           })
           .map((site) => (
-            <StatusCard key={site.url} site={site} />
+            <StatusCard key={site.url} site={site} linkScan={linkScans[site.url]} />
           ))}
       </div>
 

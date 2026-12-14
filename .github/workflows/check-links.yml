@@ -1,0 +1,51 @@
+name: Check Broken Links
+
+# Daily crawl of every monitored site for broken internal links, images and files (CTF-413).
+# Results are committed to links.json; the "Check Sites" workflow picks them up
+# and deploys them to the dashboard on its next run (within ~10 minutes).
+
+on:
+  schedule:
+    # 10:17 UTC = 5:17 AM Eastern (6:17 AM during daylight time)
+    - cron: '17 10 * * *'
+  workflow_dispatch:
+
+concurrency:
+  group: check-links
+  cancel-in-progress: false
+
+jobs:
+  scan:
+    runs-on: ubuntu-latest
+    timeout-minutes: 120
+
+    permissions:
+      contents: write
+
+    steps:
+      - name: Checkout repo
+        uses: actions/checkout@v4.2.2
+
+      - name: Setup Node.js
+        uses: actions/setup-node@v4.4.0
+        with:
+          node-version: 24
+
+      - name: Run broken-link scan
+        env:
+          SLACK_WEBHOOK_URL: ${{ secrets.SLACK_WEBHOOK_URL }}
+        run: node check-links.js
+
+      - name: Commit updated links.json
+        run: |
+          git config user.name "github-actions"
+          git config user.email "github-actions@github.com"
+          git add links.json
+          git diff --staged --quiet && exit 0
+          git commit -m "Update links.json"
+          # The 10-minute status workflow may have pushed while we were scanning.
+          for attempt in 1 2 3; do
+            git pull --rebase && git push && exit 0
+            sleep 10
+          done
+          exit 1
