@@ -37,7 +37,7 @@ https://lturf.github.io/dsm-status-dashboard/
 
 ## How It Works
 
-1. GitHub Actions runs automatic site checks every 10 minutes.
+1. cron-job.org triggers the site checks in GitHub Actions every 10 minutes (see **Scheduling** below).
 2. The monitoring script checks each configured website.
 3. Results are displayed on the live dashboard.
 4. If a site goes down, a Slack alert is sent automatically.
@@ -70,7 +70,7 @@ Example recovery alert:
 
 ## Broken Link Scan
 
-A daily GitHub Actions workflow (`.github/workflows/check-links.yml`, runs at about 5:17 AM Eastern) runs `check-links.js`, which:
+A daily GitHub Actions workflow (`.github/workflows/check-links.yml`, triggered by cron-job.org at 5:17 AM Eastern) runs `check-links.js`, which:
 
 * crawls each site in `sites.json`, following internal links (up to 200 pages per site)
 * checks every internal page link, image and file (PDFs, downloads, etc.) it finds
@@ -96,6 +96,27 @@ Optional per-site settings in `sites.json`:
   "skipLinkScan": false
 }
 ```
+
+
+
+## Scheduling
+
+GitHub's built-in workflow scheduler proved unreliable for this repo: the 10-minute check often ran only 1-4 times a day. The workflows no longer use GitHub's `schedule:` trigger. Instead, two free [cron-job.org](https://cron-job.org) jobs start them through GitHub's "run workflow" API:
+
+| cron-job.org job | Workflow | Schedule |
+|---|---|---|
+| DSM – Check Sites | `check-sites.yml` | every 10 minutes |
+| DSM – Check Broken Links | `check-links.yml` | daily at 5:17 AM (America/Detroit) |
+
+Each job sends a `POST` to `https://api.github.com/repos/lturf/dsm-status-dashboard/actions/workflows/<workflow file>/dispatches` with the body `{"ref":"main"}` and these headers:
+
+* `Authorization: Bearer <token>`: a fine-grained GitHub token limited to this repo, with **Actions: Read and write** only
+* `Accept: application/vnd.github+json`
+* `X-GitHub-Api-Version: 2022-11-28`
+
+**When the token expires**, both jobs fail with HTTP 401 and cron-job.org sends a failure email. Generate a new token with the same settings and paste it into both jobs. cron-job.org also disables a job after repeated failures, so re-enable the jobs if they've stopped.
+
+Both workflows can still be run by hand from the **Actions** tab → choose the workflow → **Run workflow**.
 
 
 
@@ -146,10 +167,8 @@ After updating the file and pushing changes to GitHub, the dashboard will automa
 
 ## Important Notes
 
-* GitHub Actions scheduled workflows may occasionally run a few minutes late.
 * Website status updates may take a short time to appear due to GitHub Pages caching.
 * `status.json` and `links.json` files are generated automatically and generally should not be edited manually.
-* GitHub Actions scheduling is used as a lightweight monitoring solution and may not always run at exact 10-minute intervals.
 
 
 
@@ -164,7 +183,6 @@ Potential future improvements include:
 * advanced dashboard filtering/search
 * incident history tracking
 * admin dashboard for adding/removing websites
-* Cloudflare Worker-based scheduling for more reliable check frequency
 
 
 

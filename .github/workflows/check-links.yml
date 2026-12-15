@@ -4,10 +4,8 @@ name: Check Broken Links
 # Results are committed to links.json; the "Check Sites" workflow picks them up
 # and deploys them to the dashboard on its next run (within ~10 minutes).
 
+# Triggered daily at 5:17 AM Eastern by cron-job.org via the workflow_dispatch API.
 on:
-  schedule:
-    # 10:17 UTC = 5:17 AM Eastern (6:17 AM during daylight time)
-    - cron: '17 10 * * *'
   workflow_dispatch:
 
 concurrency:
