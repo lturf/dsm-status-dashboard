@@ -8,6 +8,12 @@
 //   "linkScanMaxPages": 200            override the page cap for one site
 //   "ignoreLinkPatterns": ["/old-promo"] skip URLs containing any of these strings
 //   "skipLinkScan": true               leave this site out of the link scan
+//
+// Files behind Cloudflare: when an image or file is answered from Cloudflare's
+// cache, it is checked again with a one-off query parameter so the request
+// reaches the site's own server. A file that is gone from the server (404/410)
+// but still served from the cache is reported separately as "missing on server",
+// so it can be fixed before the cached copy expires and visitors see it break.
 
 import fs from "fs";
 
@@ -43,6 +49,11 @@ const DEFAULT_IGNORE_PATTERNS = [
 // Status codes that usually mean "bot protection / login required", not a broken link.
 // 406 is what Shopify (and some firewalls) return when they refuse automated requests.
 const NOT_BROKEN_STATUSES = new Set([401, 403, 406, 429]);
+
+// cf-cache-status values that mean the response came from Cloudflare's cache.
+const CACHED_STATUSES = new Set(["HIT", "STALE", "UPDATING", "REVALIDATED"]);
+const CACHE_BUST_PARAM = "dsm-check";
+const MISSING_ON_SERVER_STATUSES = new Set([404, 410]);
 
 const PAGE_EXTENSIONS = /\.(html?|php|aspx?)$/i;
 const FILE_EXTENSIONS =
@@ -163,7 +174,8 @@ async function fetchUrl(url, { wantBody }) {
       await res.body?.cancel().catch(() => {});
     }
 
-    return { status: res.status, error: null, finalUrl: res.url || url, contentType, html };
+    const cacheStatus = (res.headers.get("cf-cache-status") || "").toUpperCase() || null;
+    return { status: res.status, error: null, finalUrl: res.url || url, contentType, html, cacheStatus };
   } catch (err) {
     const error = err.name === "TimeoutError" ? "Timeout" : err.cause?.code || err.message;
     return { status: null, error, finalUrl: url, contentType: "" };
@@ -285,6 +297,41 @@ async function scanSite(site) {
     if (!isBroken(retry, site)) entry.result = retry;
   }
 
+  // Phase 4: files answered from Cloudflare's cache are re-checked on the
+  // site's own server, to catch files that were deleted but are still cached.
+  const cachedFiles = [...seen.entries()].filter(
+    ([, e]) => e.kind === "file" && !isBroken(e.result, site) && CACHED_STATUSES.has(e.result.cacheStatus),
+  );
+  const bustStamp = Date.now();
+  let fileIdx = 0;
+  async function originWorker() {
+    while (fileIdx < cachedFiles.length) {
+      const [url, entry] = cachedFiles[fileIdx++];
+      const bust = new URL(url);
+      bust.searchParams.set(CACHE_BUST_PARAM, String(bustStamp));
+      let origin = await fetchUrl(bust.toString(), { wantBody: false });
+      // Only trust the answer if it really bypassed the cache.
+      if (CACHED_STATUSES.has(origin.cacheStatus)) continue;
+      if (MISSING_ON_SERVER_STATUSES.has(origin.status)) {
+        await sleep(500);
+        origin = await fetchUrl(bust.toString(), { wantBody: false });
+        if (MISSING_ON_SERVER_STATUSES.has(origin.status)) entry.originStatus = origin.status;
+      }
+    }
+  }
+  await Promise.all(Array.from({ length: CONCURRENCY_PER_SITE }, originWorker));
+
+  const missingOnServer = [...seen.entries()]
+    .filter(([, e]) => e.originStatus)
+    .map(([url, e]) => ({
+      url,
+      type: "file",
+      originStatus: e.originStatus,
+      error: `HTTP ${e.originStatus} on server (still served from Cloudflare's cache)`,
+      foundOn: [...e.foundOn],
+    }))
+    .sort((a, b) => a.url.localeCompare(b.url));
+
   const broken = [...seen.entries()]
     .filter(([, e]) => isBroken(e.result, site))
     .map(([url, e]) => ({
@@ -304,6 +351,8 @@ async function scanSite(site) {
     linksChecked: seen.size,
     truncated,
     broken,
+    missingOnServer,
+    cachedFilesChecked: cachedFiles.length,
     durationMs: Date.now() - started,
     checkedAt: new Date().toISOString(),
   };
@@ -314,17 +363,32 @@ async function sendSlackAlert(newBySite) {
   if (!webhookUrl || newBySite.length === 0) return false;
 
   const MAX_PER_SITE = 5;
-  const blocks = newBySite.map(({ site, links }) => {
-    const lines = links
+  const listLines = (items) => {
+    const lines = items
       .slice(0, MAX_PER_SITE)
       .map((l) => `   ◦ ${l.url} — ${l.error}${l.foundOn[0] ? ` (on ${l.foundOn[0]})` : ""}`);
-    if (links.length > MAX_PER_SITE) lines.push(`   ◦ …and ${links.length - MAX_PER_SITE} more`);
-    return `• *${site.name}* (${site.platform}) — ${links.length} new broken link${links.length > 1 ? "s" : ""}\n${lines.join("\n")}`;
+    if (items.length > MAX_PER_SITE) lines.push(`   ◦ …and ${items.length - MAX_PER_SITE} more`);
+    return lines.join("\n");
+  };
+  const plural = (n, word) => `${n} ${word}${n > 1 ? "s" : ""}`;
+
+  const blocks = newBySite.map(({ site, links, missing }) => {
+    const parts = [];
+    if (links.length) {
+      parts.push(`• *${site.name}* (${site.platform}) — ${plural(links.length, "new broken link")}\n${listLines(links)}`);
+    }
+    if (missing.length) {
+      parts.push(
+        `• *${site.name}* (${site.platform}) — ${plural(missing.length, "file")} missing on the server ` +
+          `(still loading from Cloudflare's cache, will break when the cached copy expires)\n${listLines(missing)}`,
+      );
+    }
+    return parts.join("\n\n");
   });
 
   const message = {
     text:
-      `🔗 *Broken Link Scan*\n\nNew broken links found:\n${blocks.join("\n\n")}\n\n` +
+      `🔗 *Broken Link Scan*\n\nNew issues found:\n${blocks.join("\n\n")}\n\n` +
       `Full list: https://lturf.github.io/dsm-status-dashboard/`,
   };
 
@@ -361,6 +425,7 @@ async function main() {
           linksChecked: 0,
           truncated: false,
           broken: [],
+          missingOnServer: [],
           scanError: err.message,
           checkedAt: new Date().toISOString(),
         })),
@@ -368,8 +433,10 @@ async function main() {
     );
     for (const r of batchResults) {
       console.log(
-        `${r.scanError ? "⏭️ " : r.broken.length ? "⚠️ " : "✅"} ${r.name} — ${r.pagesScanned} pages, ${r.linksChecked} links, ` +
-          `${r.broken.length} broken${r.truncated ? " (page cap reached)" : ""}${r.scanError ? ` [scan error: ${r.scanError}]` : ""}`,
+        `${r.scanError ? "⏭️ " : r.broken.length || r.missingOnServer.length ? "⚠️ " : "✅"} ${r.name} — ` +
+          `${r.pagesScanned} pages, ${r.linksChecked} links, ${r.broken.length} broken` +
+          `${r.missingOnServer.length ? `, ${r.missingOnServer.length} missing on server (cached)` : ""}` +
+          `${r.truncated ? " (page cap reached)" : ""}${r.scanError ? ` [scan error: ${r.scanError}]` : ""}`,
       );
     }
     results.push(...batchResults);
@@ -381,18 +448,23 @@ async function main() {
   );
   console.log(`${OUTPUT_FILE} updated`);
 
-  // Only alert on links that weren't already broken in the previous scan.
+  // Only alert on issues that weren't already reported in the previous scan.
   const newBySite = results
     .map((r) => {
       const prev = previous.sites?.find((p) => p.url === r.url);
       const prevBroken = new Set((prev?.broken || []).map((b) => b.url));
-      return { site: r, links: r.broken.filter((b) => !prevBroken.has(b.url)) };
+      const prevMissing = new Set((prev?.missingOnServer || []).map((b) => b.url));
+      return {
+        site: r,
+        links: r.broken.filter((b) => !prevBroken.has(b.url)),
+        missing: r.missingOnServer.filter((b) => !prevMissing.has(b.url)),
+      };
     })
-    .filter((x) => x.links.length > 0);
+    .filter((x) => x.links.length > 0 || x.missing.length > 0);
 
   if (newBySite.length) {
     const sent = await sendSlackAlert(newBySite);
-    console.log(sent ? "Slack broken-link alert sent" : "New broken links found (Slack not configured)");
+    console.log(sent ? "Slack broken-link alert sent" : "New issues found (Slack not configured)");
   } else {
     console.log("No new broken links");
   }

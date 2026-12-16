@@ -306,3 +306,24 @@
 .summary-links {
   color: #ffb547;
 }
+
+/* Files deleted from the server but still served from Cloudflare's cache */
+
+.missing-on-server .broken-count,
+.missing-on-server .broken-reason,
+.summary-missing {
+  color: #c9a6ff;
+}
+
+.missing-on-server + .missing-on-server,
+.broken-links + .missing-on-server {
+  margin-top: 8px;
+  padding-top: 8px;
+}
+
+.missing-note {
+  margin: 8px 0 0;
+  color: #999;
+  font-size: 12px;
+  line-height: 1.4;
+}

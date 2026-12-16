@@ -10,6 +10,37 @@ function shortPath(url) {
   }
 }
 
+function LinkList({ links }) {
+  return (
+    <ul>
+      {links.map((link) => (
+        <li key={link.url}>
+          <a href={link.url} target="_blank" rel="noopener noreferrer" className="broken-url">
+            {shortPath(link.url)}
+          </a>
+          <span className="broken-reason">
+            {link.type === "file" ? "File · " : ""}
+            {link.error}
+          </span>
+          {link.foundOn.length > 0 && (
+            <span className="found-on">
+              Found on{" "}
+              {link.foundOn.map((page, i) => (
+                <span key={page}>
+                  {i > 0 && ", "}
+                  <a href={page} target="_blank" rel="noopener noreferrer">
+                    {shortPath(page)}
+                  </a>
+                </span>
+              ))}
+            </span>
+          )}
+        </li>
+      ))}
+    </ul>
+  );
+}
+
 function BrokenLinks({ linkScan }) {
   if (!linkScan) return null;
 
@@ -18,47 +49,43 @@ function BrokenLinks({ linkScan }) {
   }
 
   const { broken, pagesScanned, checkedAt } = linkScan;
+  const missing = linkScan.missingOnServer || [];
   const scannedText = `${pagesScanned} page${pagesScanned === 1 ? "" : "s"} scanned ${new Date(checkedAt).toLocaleDateString()}`;
 
-  if (broken.length === 0) {
+  if (broken.length === 0 && missing.length === 0) {
     return <p className="links-meta links-ok">No broken links · {scannedText}</p>;
   }
 
   return (
-    <details className="broken-links">
-      <summary>
-        <span className="broken-count">
-          {broken.length} broken link{broken.length > 1 ? "s" : ""}
-        </span>
-        <span className="links-meta-inline">{scannedText}</span>
-      </summary>
-      <ul>
-        {broken.map((link) => (
-          <li key={link.url}>
-            <a href={link.url} target="_blank" rel="noopener noreferrer" className="broken-url">
-              {shortPath(link.url)}
-            </a>
-            <span className="broken-reason">
-              {link.type === "file" ? "File · " : ""}
-              {link.error}
+    <>
+      {broken.length > 0 && (
+        <details className="broken-links">
+          <summary>
+            <span className="broken-count">
+              {broken.length} broken link{broken.length > 1 ? "s" : ""}
             </span>
-            {link.foundOn.length > 0 && (
-              <span className="found-on">
-                Found on{" "}
-                {link.foundOn.map((page, i) => (
-                  <span key={page}>
-                    {i > 0 && ", "}
-                    <a href={page} target="_blank" rel="noopener noreferrer">
-                      {shortPath(page)}
-                    </a>
-                  </span>
-                ))}
-              </span>
-            )}
-          </li>
-        ))}
-      </ul>
-    </details>
+            <span className="links-meta-inline">{scannedText}</span>
+          </summary>
+          <LinkList links={broken} />
+        </details>
+      )}
+      {missing.length > 0 && (
+        <details className="broken-links missing-on-server">
+          <summary>
+            <span className="broken-count">
+              {missing.length} file{missing.length > 1 ? "s" : ""} missing on server
+            </span>
+            {broken.length === 0 && <span className="links-meta-inline">{scannedText}</span>}
+          </summary>
+          <p className="missing-note">
+            {missing.length > 1 ? "These still load" : "This still loads"} for visitors from Cloudflare&apos;s
+            cache, but {missing.length > 1 ? "have" : "has"} been deleted from the website&apos;s server and will
+            break when the cached copy expires.
+          </p>
+          <LinkList links={missing} />
+        </details>
+      )}
+    </>
   );
 }
 
@@ -122,6 +149,10 @@ export default function App() {
     (sum, scan) => sum + (scan.broken?.length || 0),
     0,
   );
+  const missingFileCount = Object.values(linkScans).reduce(
+    (sum, scan) => sum + (scan.missingOnServer?.length || 0),
+    0,
+  );
   const sitesWithBrokenLinks = Object.values(linkScans).filter((scan) => scan.broken?.length).length;
 
   return (
@@ -138,6 +169,12 @@ export default function App() {
               {" "}
               · {brokenLinkCount} broken link{brokenLinkCount > 1 ? "s" : ""} across{" "}
               {sitesWithBrokenLinks} site{sitesWithBrokenLinks > 1 ? "s" : ""}
+            </span>
+          )}
+          {missingFileCount > 0 && (
+            <span className="summary-missing">
+              {" "}
+              · {missingFileCount} file{missingFileCount > 1 ? "s" : ""} missing on server
             </span>
           )}
         </p>

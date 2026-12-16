@@ -76,9 +76,18 @@ A daily GitHub Actions workflow (`.github/workflows/check-links.yml`, triggered 
 * checks every internal page link, image and file (PDFs, downloads, etc.) it finds
 * treats 404s, other 4xx errors, 5xx errors and timeouts as broken (401/403/406/429 are ignored, since they usually mean bot protection or a login page)
 * re-checks anything broken once before reporting it, to filter out blips
+* checks images and files on the website's own server when Cloudflare answered from its cache (see below)
 * skips admin, cart, checkout, account, login and feed URLs (including Shopify's `/customer_authentication` login links)
 * writes results to `links.json`, which the dashboard shows on each site card
 * sends a Slack alert only for links that are **newly** broken since the previous scan
+
+### Files missing on the server (Cloudflare cache)
+
+Sites behind Cloudflare can keep serving a cached copy of an image or file for weeks after it has been deleted from the website's server. Visitors see it working until the cached copy expires, and then it suddenly breaks.
+
+When an image or file comes back from Cloudflare's cache (`cf-cache-status: HIT`), the scan checks it again with a one-off `?dsm-check=` parameter so the request reaches the website's own server. If the server answers 404 or 410, the file is listed separately on the dashboard as **"missing on server"**, and Slack gets a one-time alert. Pages are not checked this way, because for pages the cached copy is what visitors actually see.
+
+If a site's Cloudflare settings ignore query strings, the extra check can't get past the cache, and the scan skips it for that file.
 
 External links are not checked. If a site's homepage is down, the link scan skips it (the uptime check already alerts on that).
 
