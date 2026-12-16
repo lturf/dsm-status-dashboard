@@ -74,9 +74,9 @@ A daily GitHub Actions workflow (`.github/workflows/check-links.yml`, triggered 
 
 * crawls each site in `sites.json`, following internal links (up to 200 pages per site)
 * checks every internal page link, image and file (PDFs, downloads, etc.) it finds
-* treats 404s, other 4xx errors, 5xx errors and timeouts as broken (401/403/429 are ignored, since they usually mean bot protection or a login page)
+* treats 404s, other 4xx errors, 5xx errors and timeouts as broken (401/403/406/429 are ignored, since they usually mean bot protection or a login page)
 * re-checks anything broken once before reporting it, to filter out blips
-* skips admin, cart, checkout, account and feed URLs
+* skips admin, cart, checkout, account, login and feed URLs (including Shopify's `/customer_authentication` login links)
 * writes results to `links.json`, which the dashboard shows on each site card
 * sends a Slack alert only for links that are **newly** broken since the previous scan
 
