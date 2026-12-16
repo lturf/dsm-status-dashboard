@@ -5,7 +5,7 @@
 // and sends a Slack alert when NEW broken links appear.
 //
 // Optional per-site settings in sites.json:
-//   "linkScanMaxPages": 200            override the page cap for one site
+//   "linkScanMaxPages": 1000           override the page cap (default 500) for one site
 //   "ignoreLinkPatterns": ["/old-promo"] skip URLs containing any of these strings
 //   "skipLinkScan": true               leave this site out of the link scan
 //
@@ -20,7 +20,7 @@ import fs from "fs";
 const SITES_FILE = process.env.SITES_FILE || "sites.json";
 const OUTPUT_FILE = process.env.LINKS_FILE || "links.json";
 
-const MAX_PAGES_PER_SITE = Number(process.env.LINK_SCAN_MAX_PAGES || 200);
+const MAX_PAGES_PER_SITE = Number(process.env.LINK_SCAN_MAX_PAGES || 500);
 const MAX_SITE_DURATION_MS = Number(process.env.LINK_SCAN_MAX_SITE_MS || 8 * 60 * 1000);
 const REQUEST_TIMEOUT_MS = 15000;
 const CONCURRENCY_PER_SITE = 4;
