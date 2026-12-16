@@ -1,5 +1,5 @@
 {
-  "checkedAt": "2026-12-15T20:48:56.293Z",
+  "checkedAt": "2026-12-16T10:23:44.213Z",
   "sites": [
     {
       "name": "AgroExpo",
@@ -9,8 +9,8 @@
       "linksChecked": 423,
       "truncated": false,
       "broken": [],
-      "durationMs": 34786,
-      "checkedAt": "2026-12-15T20:44:38.051Z"
+      "durationMs": 40099,
+      "checkedAt": "2026-12-16T10:17:51.934Z"
     },
     {
       "name": "Apparatus Central Repair",
@@ -20,8 +20,8 @@
       "linksChecked": 11,
       "truncated": false,
       "broken": [],
-      "durationMs": 1014,
-      "checkedAt": "2026-12-15T20:44:04.330Z"
+      "durationMs": 3244,
+      "checkedAt": "2026-12-16T10:17:15.200Z"
     },
     {
       "name": "Apple Barrel Cider Mill",
@@ -40,13 +40,13 @@
             "https://ithacashedsales.com/",
             "https://ithacashedsales.com/pages/about",
             "https://ithacashedsales.com/pages/our-team",
-            "https://ithacashedsales.com/pages/contact",
-            "https://ithacashedsales.com/collections/all"
+            "https://ithacashedsales.com/collections/all",
+            "https://ithacashedsales.com/pages/contact"
           ]
         }
       ],
-      "durationMs": 24328,
-      "checkedAt": "2026-12-15T20:44:27.646Z"
+      "durationMs": 60835,
+      "checkedAt": "2026-12-16T10:18:12.792Z"
     },
     {
       "name": "Bellingar Packing",
@@ -56,8 +56,8 @@
       "linksChecked": 16,
       "truncated": false,
       "broken": [],
-      "durationMs": 2713,
-      "checkedAt": "2026-12-15T20:44:40.764Z"
+      "durationMs": 1632,
+      "checkedAt": "2026-12-16T10:18:14.424Z"
     },
     {
       "name": "C L Asphalt Maintenance",
@@ -67,8 +67,8 @@
       "linksChecked": 7,
       "truncated": false,
       "broken": [],
-      "durationMs": 434,
-      "checkedAt": "2026-12-15T20:44:38.486Z"
+      "durationMs": 1427,
+      "checkedAt": "2026-12-16T10:18:14.219Z"
     },
     {
       "name": "Crooked Tine Ranch",
@@ -78,8 +78,8 @@
       "linksChecked": 8,
       "truncated": false,
       "broken": [],
-      "durationMs": 1363,
-      "checkedAt": "2026-12-15T20:44:39.416Z"
+      "durationMs": 4186,
+      "checkedAt": "2026-12-16T10:18:16.979Z"
     },
     {
       "name": "Dave Netti Homes",
@@ -89,8 +89,8 @@
       "linksChecked": 369,
       "truncated": false,
       "broken": [],
-      "durationMs": 5184,
-      "checkedAt": "2026-12-15T20:44:45.949Z"
+      "durationMs": 10854,
+      "checkedAt": "2026-12-16T10:18:27.833Z"
     },
     {
       "name": "Delight Builder Services",
@@ -100,15 +100,15 @@
       "linksChecked": 8,
       "truncated": false,
       "broken": [],
-      "durationMs": 714,
-      "checkedAt": "2026-12-15T20:44:41.480Z"
+      "durationMs": 2302,
+      "checkedAt": "2026-12-16T10:18:19.282Z"
     },
     {
       "name": "Delight Remodel & Design",
       "url": "https://delightremodel.com/",
       "platform": "WordPress",
       "pagesScanned": 162,
-      "linksChecked": 1340,
+      "linksChecked": 1354,
       "truncated": false,
       "broken": [
         {
@@ -118,15 +118,15 @@
           "error": "HTTP 404",
           "foundOn": [
             "https://delightremodel.com/builder-services/",
-            "https://delightremodel.com/news-and-awards/",
             "https://delightremodel.com/blog/",
+            "https://delightremodel.com/news-and-awards/",
             "https://delightremodel.com/blog/2/",
             "https://delightremodel.com/blog/4/"
           ]
         }
       ],
-      "durationMs": 25359,
-      "checkedAt": "2026-12-15T20:45:06.125Z"
+      "durationMs": 58220,
+      "checkedAt": "2026-12-16T10:19:15.200Z"
     },
     {
       "name": "Design Squad Media",
@@ -136,8 +136,8 @@
       "linksChecked": 266,
       "truncated": false,
       "broken": [],
-      "durationMs": 5665,
-      "checkedAt": "2026-12-15T20:45:11.790Z"
+      "durationMs": 13453,
+      "checkedAt": "2026-12-16T10:19:28.653Z"
     },
     {
       "name": "Doerr Real Estate & Management",
@@ -147,8 +147,8 @@
       "linksChecked": 103,
       "truncated": false,
       "broken": [],
-      "durationMs": 4006,
-      "checkedAt": "2026-12-15T20:45:10.132Z"
+      "durationMs": 7767,
+      "checkedAt": "2026-12-16T10:19:22.967Z"
     },
     {
       "name": "Dynamic Outdoor Services",
@@ -158,8 +158,8 @@
       "linksChecked": 7,
       "truncated": false,
       "broken": [],
-      "durationMs": 546,
-      "checkedAt": "2026-12-15T20:45:06.673Z"
+      "durationMs": 2555,
+      "checkedAt": "2026-12-16T10:19:17.755Z"
     },
     {
       "name": "Exclusive Physical Therapy",
@@ -169,8 +169,8 @@
       "linksChecked": 274,
       "truncated": false,
       "broken": [],
-      "durationMs": 12224,
-      "checkedAt": "2026-12-15T20:45:24.015Z"
+      "durationMs": 16898,
+      "checkedAt": "2026-12-16T10:19:45.551Z"
     },
     {
       "name": "FaithWorks CNA Academy",
@@ -180,8 +180,8 @@
       "linksChecked": 58,
       "truncated": false,
       "broken": [],
-      "durationMs": 2711,
-      "checkedAt": "2026-12-15T20:45:14.503Z"
+      "durationMs": 4857,
+      "checkedAt": "2026-12-16T10:19:33.511Z"
     },
     {
       "name": "Herald Health",
@@ -191,19 +191,19 @@
       "linksChecked": 9,
       "truncated": false,
       "broken": [],
-      "durationMs": 1181,
-      "checkedAt": "2026-12-15T20:45:12.974Z"
+      "durationMs": 632,
+      "checkedAt": "2026-12-16T10:19:29.286Z"
     },
     {
       "name": "K Fedewa",
       "url": "https://kfedewabuilders.com/",
       "platform": "WordPress",
-      "pagesScanned": 162,
-      "linksChecked": 1973,
+      "pagesScanned": 158,
+      "linksChecked": 2031,
       "truncated": false,
       "broken": [],
-      "durationMs": 114716,
-      "checkedAt": "2026-12-15T20:47:18.731Z"
+      "durationMs": 131680,
+      "checkedAt": "2026-12-16T10:21:57.231Z"
     },
     {
       "name": "Looking Glass Brewing Company",
@@ -213,8 +213,8 @@
       "linksChecked": 13,
       "truncated": false,
       "broken": [],
-      "durationMs": 2465,
-      "checkedAt": "2026-12-15T20:45:26.480Z"
+      "durationMs": 1562,
+      "checkedAt": "2026-12-16T10:19:47.113Z"
     },
     {
       "name": "Mid-America Solar",
@@ -224,8 +224,8 @@
       "linksChecked": 174,
       "truncated": false,
       "broken": [],
-      "durationMs": 4294,
-      "checkedAt": "2026-12-15T20:45:28.310Z"
+      "durationMs": 12933,
+      "checkedAt": "2026-12-16T10:19:58.485Z"
     },
     {
       "name": "Monroe Asphalt Company",
@@ -235,8 +235,8 @@
       "linksChecked": 7,
       "truncated": false,
       "broken": [],
-      "durationMs": 1081,
-      "checkedAt": "2026-12-15T20:47:19.812Z"
+      "durationMs": 731,
+      "checkedAt": "2026-12-16T10:21:57.962Z"
     },
     {
       "name": "MorrisCRM",
@@ -246,8 +246,8 @@
       "linksChecked": 17,
       "truncated": false,
       "broken": [],
-      "durationMs": 1650,
-      "checkedAt": "2026-12-15T20:47:20.382Z"
+      "durationMs": 2069,
+      "checkedAt": "2026-12-16T10:21:59.301Z"
     },
     {
       "name": "Mr. Asphalt",
@@ -257,19 +257,19 @@
       "linksChecked": 39,
       "truncated": false,
       "broken": [],
-      "durationMs": 4969,
-      "checkedAt": "2026-12-15T20:47:23.702Z"
+      "durationMs": 3289,
+      "checkedAt": "2026-12-16T10:22:00.521Z"
     },
     {
       "name": "Northwoods Whitetails",
       "url": "https://www.northwoodswhitetails.com/",
       "platform": "Shopify",
-      "pagesScanned": 90,
-      "linksChecked": 711,
+      "pagesScanned": 89,
+      "linksChecked": 710,
       "truncated": false,
       "broken": [],
-      "durationMs": 10319,
-      "checkedAt": "2026-12-15T20:47:34.021Z"
+      "durationMs": 25712,
+      "checkedAt": "2026-12-16T10:22:26.233Z"
     },
     {
       "name": "O'Connell Recruiting",
@@ -279,8 +279,8 @@
       "linksChecked": 15,
       "truncated": false,
       "broken": [],
-      "durationMs": 3495,
-      "checkedAt": "2026-12-15T20:47:27.198Z"
+      "durationMs": 1354,
+      "checkedAt": "2026-12-16T10:22:01.875Z"
     },
     {
       "name": "Olympian Tool",
@@ -290,8 +290,8 @@
       "linksChecked": 98,
       "truncated": false,
       "broken": [],
-      "durationMs": 3688,
-      "checkedAt": "2026-12-15T20:47:27.392Z"
+      "durationMs": 6554,
+      "checkedAt": "2026-12-16T10:22:07.076Z"
     },
     {
       "name": "Open Door Real Estate & Management",
@@ -301,8 +301,8 @@
       "linksChecked": 72,
       "truncated": false,
       "broken": [],
-      "durationMs": 2883,
-      "checkedAt": "2026-12-15T20:47:36.904Z"
+      "durationMs": 4530,
+      "checkedAt": "2026-12-16T10:22:30.763Z"
     },
     {
       "name": "Premier Pavements",
@@ -312,8 +312,8 @@
       "linksChecked": 9,
       "truncated": false,
       "broken": [],
-      "durationMs": 3061,
-      "checkedAt": "2026-12-15T20:47:37.083Z"
+      "durationMs": 2205,
+      "checkedAt": "2026-12-16T10:22:28.438Z"
     },
     {
       "name": "Quality Solar",
@@ -333,8 +333,8 @@
           ]
         }
       ],
-      "durationMs": 4685,
-      "checkedAt": "2026-12-15T20:47:38.708Z"
+      "durationMs": 6764,
+      "checkedAt": "2026-12-16T10:22:32.997Z"
     },
     {
       "name": "Redwing Car Wash",
@@ -344,8 +344,8 @@
       "linksChecked": 5,
       "truncated": false,
       "broken": [],
-      "durationMs": 377,
-      "checkedAt": "2026-12-15T20:47:39.085Z"
+      "durationMs": 561,
+      "checkedAt": "2026-12-16T10:22:33.558Z"
     },
     {
       "name": "RSI Home Improvement",
@@ -355,8 +355,8 @@
       "linksChecked": 27,
       "truncated": false,
       "broken": [],
-      "durationMs": 1112,
-      "checkedAt": "2026-12-15T20:47:39.821Z"
+      "durationMs": 3589,
+      "checkedAt": "2026-12-16T10:22:36.587Z"
     },
     {
       "name": "Saylor-Beall",
@@ -366,8 +366,8 @@
       "linksChecked": 355,
       "truncated": false,
       "broken": [],
-      "durationMs": 8381,
-      "checkedAt": "2026-12-15T20:47:47.091Z"
+      "durationMs": 20062,
+      "checkedAt": "2026-12-16T10:22:53.060Z"
     },
     {
       "name": "Schneider Concrete",
@@ -377,19 +377,19 @@
       "linksChecked": 10,
       "truncated": false,
       "broken": [],
-      "durationMs": 1521,
-      "checkedAt": "2026-12-15T20:47:48.613Z"
+      "durationMs": 974,
+      "checkedAt": "2026-12-16T10:22:54.035Z"
     },
     {
       "name": "Somerset Painting & Home Improvements",
       "url": "https://somersetpainting.com/",
       "platform": "WordPress",
       "pagesScanned": 200,
-      "linksChecked": 434,
+      "linksChecked": 435,
       "truncated": true,
       "broken": [],
-      "durationMs": 65236,
-      "checkedAt": "2026-12-15T20:48:52.328Z"
+      "durationMs": 43986,
+      "checkedAt": "2026-12-16T10:23:37.047Z"
     },
     {
       "name": "Stripe King",
@@ -399,8 +399,8 @@
       "linksChecked": 10,
       "truncated": false,
       "broken": [],
-      "durationMs": 524,
-      "checkedAt": "2026-12-15T20:47:47.617Z"
+      "durationMs": 908,
+      "checkedAt": "2026-12-16T10:22:53.969Z"
     },
     {
       "name": "United Solar Solutions",
@@ -410,8 +410,8 @@
       "linksChecked": 76,
       "truncated": false,
       "broken": [],
-      "durationMs": 3965,
-      "checkedAt": "2026-12-15T20:48:56.293Z"
+      "durationMs": 3588,
+      "checkedAt": "2026-12-16T10:23:40.636Z"
     },
     {
       "name": "West Property Services",
@@ -421,8 +421,8 @@
       "linksChecked": 112,
       "truncated": false,
       "broken": [],
-      "durationMs": 3232,
-      "checkedAt": "2026-12-15T20:48:55.561Z"
+      "durationMs": 7164,
+      "checkedAt": "2026-12-16T10:23:44.212Z"
     }
   ]
 }
