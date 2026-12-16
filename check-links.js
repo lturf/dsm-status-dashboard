@@ -32,6 +32,7 @@ const DEFAULT_IGNORE_PATTERNS = [
   "/cart",
   "/checkout",
   "/account",
+  "/customer_authentication", // Shopify customer login redirect
   "/my-account",
   "add-to-cart=",
   "/feed",
@@ -40,7 +41,8 @@ const DEFAULT_IGNORE_PATTERNS = [
 ];
 
 // Status codes that usually mean "bot protection / login required", not a broken link.
-const NOT_BROKEN_STATUSES = new Set([401, 403, 429]);
+// 406 is what Shopify (and some firewalls) return when they refuse automated requests.
+const NOT_BROKEN_STATUSES = new Set([401, 403, 406, 429]);
 
 const PAGE_EXTENSIONS = /\.(html?|php|aspx?)$/i;
 const FILE_EXTENSIONS =
