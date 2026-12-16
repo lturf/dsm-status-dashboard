@@ -50,7 +50,9 @@ function BrokenLinks({ linkScan }) {
 
   const { broken, pagesScanned, checkedAt } = linkScan;
   const missing = linkScan.missingOnServer || [];
-  const scannedText = `${pagesScanned} page${pagesScanned === 1 ? "" : "s"} scanned ${new Date(checkedAt).toLocaleDateString()}`;
+  const scannedText =
+    `${pagesScanned} page${pagesScanned === 1 ? "" : "s"} scanned ${new Date(checkedAt).toLocaleDateString()}` +
+    (linkScan.truncated ? " (page limit reached, not all pages checked)" : "");
 
   if (broken.length === 0 && missing.length === 0) {
     return <p className="links-meta links-ok">No broken links · {scannedText}</p>;

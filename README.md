@@ -72,7 +72,7 @@ Example recovery alert:
 
 A daily GitHub Actions workflow (`.github/workflows/check-links.yml`, triggered by cron-job.org at 5:17 AM Eastern) runs `check-links.js`, which:
 
-* crawls each site in `sites.json`, following internal links (up to 200 pages per site)
+* crawls each site in `sites.json`, following internal links (up to 500 pages per site; if a site has more, its dashboard card says the page limit was reached)
 * checks every internal page link, image and file (PDFs, downloads, etc.) it finds
 * treats 404s, other 4xx errors, 5xx errors and timeouts as broken (401/403/406/429 are ignored, since they usually mean bot protection or a login page)
 * re-checks anything broken once before reporting it, to filter out blips
@@ -100,7 +100,7 @@ Optional per-site settings in `sites.json`:
   "name": "Example Website",
   "url": "https://example.com",
   "platform": "WordPress",
-  "linkScanMaxPages": 400,
+  "linkScanMaxPages": 1000,
   "ignoreLinkPatterns": ["/old-promo", "/members-only"],
   "skipLinkScan": false
 }
