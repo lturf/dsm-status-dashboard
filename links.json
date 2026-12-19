@@ -1,5 +1,5 @@
 {
-  "checkedAt": "2026-12-18T10:26:46.679Z",
+  "checkedAt": "2026-12-19T10:24:06.717Z",
   "sites": [
     {
       "name": "AgroExpo",
@@ -10,9 +10,9 @@
       "truncated": false,
       "broken": [],
       "missingOnServer": [],
-      "cachedFilesChecked": 145,
-      "durationMs": 54680,
-      "checkedAt": "2026-12-18T10:18:14.312Z"
+      "cachedFilesChecked": 383,
+      "durationMs": 43368,
+      "checkedAt": "2026-12-19T10:17:59.216Z"
     },
     {
       "name": "Apparatus Central Repair",
@@ -24,8 +24,8 @@
       "broken": [],
       "missingOnServer": [],
       "cachedFilesChecked": 0,
-      "durationMs": 5951,
-      "checkedAt": "2026-12-18T10:17:25.709Z"
+      "durationMs": 1561,
+      "checkedAt": "2026-12-19T10:17:17.580Z"
     },
     {
       "name": "Apple Barrel Cider Mill",
@@ -36,9 +36,9 @@
       "truncated": false,
       "broken": [],
       "missingOnServer": [],
-      "cachedFilesChecked": 760,
-      "durationMs": 57102,
-      "checkedAt": "2026-12-18T10:18:16.861Z"
+      "cachedFilesChecked": 824,
+      "durationMs": 22209,
+      "checkedAt": "2026-12-19T10:17:38.229Z"
     },
     {
       "name": "Bellingar Packing",
@@ -50,8 +50,8 @@
       "broken": [],
       "missingOnServer": [],
       "cachedFilesChecked": 0,
-      "durationMs": 3419,
-      "checkedAt": "2026-12-18T10:18:20.281Z"
+      "durationMs": 1931,
+      "checkedAt": "2026-12-19T10:18:01.147Z"
     },
     {
       "name": "C L Asphalt Maintenance",
@@ -63,8 +63,8 @@
       "broken": [],
       "missingOnServer": [],
       "cachedFilesChecked": 0,
-      "durationMs": 489,
-      "checkedAt": "2026-12-18T10:18:17.352Z"
+      "durationMs": 1855,
+      "checkedAt": "2026-12-19T10:18:01.072Z"
     },
     {
       "name": "Crooked Tine Ranch",
@@ -76,8 +76,8 @@
       "broken": [],
       "missingOnServer": [],
       "cachedFilesChecked": 0,
-      "durationMs": 1807,
-      "checkedAt": "2026-12-18T10:18:18.670Z"
+      "durationMs": 4000,
+      "checkedAt": "2026-12-19T10:18:03.217Z"
     },
     {
       "name": "Dave Netti Homes",
@@ -88,9 +88,9 @@
       "truncated": false,
       "broken": [],
       "missingOnServer": [],
-      "cachedFilesChecked": 16,
-      "durationMs": 9984,
-      "checkedAt": "2026-12-18T10:18:30.265Z"
+      "cachedFilesChecked": 355,
+      "durationMs": 21388,
+      "checkedAt": "2026-12-19T10:18:24.605Z"
     },
     {
       "name": "Delight Builder Services",
@@ -102,21 +102,21 @@
       "broken": [],
       "missingOnServer": [],
       "cachedFilesChecked": 0,
-      "durationMs": 536,
-      "checkedAt": "2026-12-18T10:18:20.818Z"
+      "durationMs": 1852,
+      "checkedAt": "2026-12-19T10:18:05.070Z"
     },
     {
       "name": "Delight Remodel & Design",
       "url": "https://delightremodel.com/",
       "platform": "WordPress",
       "pagesScanned": 162,
-      "linksChecked": 1344,
+      "linksChecked": 1409,
       "truncated": false,
       "broken": [],
       "missingOnServer": [],
-      "cachedFilesChecked": 772,
-      "durationMs": 85096,
-      "checkedAt": "2026-12-18T10:19:45.378Z"
+      "cachedFilesChecked": 1174,
+      "durationMs": 49851,
+      "checkedAt": "2026-12-19T10:18:53.069Z"
     },
     {
       "name": "Design Squad Media",
@@ -127,9 +127,9 @@
       "truncated": false,
       "broken": [],
       "missingOnServer": [],
-      "cachedFilesChecked": 157,
-      "durationMs": 22428,
-      "checkedAt": "2026-12-18T10:20:07.806Z"
+      "cachedFilesChecked": 191,
+      "durationMs": 12334,
+      "checkedAt": "2026-12-19T10:19:05.404Z"
     },
     {
       "name": "Doerr Real Estate & Management",
@@ -141,8 +141,8 @@
       "broken": [],
       "missingOnServer": [],
       "cachedFilesChecked": 80,
-      "durationMs": 7428,
-      "checkedAt": "2026-12-18T10:19:52.807Z"
+      "durationMs": 8012,
+      "checkedAt": "2026-12-19T10:19:01.082Z"
     },
     {
       "name": "Dynamic Outdoor Services",
@@ -154,8 +154,8 @@
       "broken": [],
       "missingOnServer": [],
       "cachedFilesChecked": 0,
-      "durationMs": 742,
-      "checkedAt": "2026-12-18T10:19:46.122Z"
+      "durationMs": 2529,
+      "checkedAt": "2026-12-19T10:18:55.600Z"
     },
     {
       "name": "Exclusive Physical Therapy",
@@ -166,9 +166,9 @@
       "truncated": false,
       "broken": [],
       "missingOnServer": [],
-      "cachedFilesChecked": 31,
-      "durationMs": 15656,
-      "checkedAt": "2026-12-18T10:20:23.463Z"
+      "cachedFilesChecked": 205,
+      "durationMs": 12712,
+      "checkedAt": "2026-12-19T10:19:18.116Z"
     },
     {
       "name": "FaithWorks CNA Academy",
@@ -179,9 +179,9 @@
       "truncated": false,
       "broken": [],
       "missingOnServer": [],
-      "cachedFilesChecked": 10,
-      "durationMs": 5403,
-      "checkedAt": "2026-12-18T10:20:13.210Z"
+      "cachedFilesChecked": 50,
+      "durationMs": 5316,
+      "checkedAt": "2026-12-19T10:19:10.720Z"
     },
     {
       "name": "Herald Health",
@@ -193,21 +193,193 @@
       "broken": [],
       "missingOnServer": [],
       "cachedFilesChecked": 0,
-      "durationMs": 2620,
-      "checkedAt": "2026-12-18T10:20:10.428Z"
+      "durationMs": 1099,
+      "checkedAt": "2026-12-19T10:19:06.504Z"
     },
     {
       "name": "K Fedewa",
       "url": "https://kfedewabuilders.com/",
       "platform": "WordPress",
-      "pagesScanned": 158,
-      "linksChecked": 2031,
+      "pagesScanned": 245,
+      "linksChecked": 2294,
       "truncated": false,
-      "broken": [],
+      "broken": [
+        {
+          "url": "https://kfedewabuilders.com/wp-content/uploads/sites/240/2018/04/new-con-int-2-1024x768.jpg",
+          "type": "file",
+          "status": 404,
+          "error": "HTTP 404",
+          "foundOn": [
+            "https://kfedewabuilders.com/replacing-your-windows-for-savings-safety-and-style/"
+          ]
+        },
+        {
+          "url": "https://kfedewabuilders.com/wp-content/uploads/sites/240/2020/02/Floor-Plan-1024x791.jpg",
+          "type": "file",
+          "status": 404,
+          "error": "HTTP 404",
+          "foundOn": [
+            "https://kfedewabuilders.com/why-you-should-attend-a-home-show/"
+          ]
+        },
+        {
+          "url": "https://kfedewabuilders.com/wp-content/uploads/sites/240/2020/03/AH-Kitchen-19-1024x538.jpg",
+          "type": "file",
+          "status": 404,
+          "error": "HTTP 404",
+          "foundOn": [
+            "https://kfedewabuilders.com/know-what-you-want-in-a-luxury-kitchen/"
+          ]
+        },
+        {
+          "url": "https://kfedewabuilders.com/wp-content/uploads/sites/240/2020/05/architecture-1171462_1280-1024x1010.jpg",
+          "type": "file",
+          "status": 404,
+          "error": "HTTP 404",
+          "foundOn": [
+            "https://kfedewabuilders.com/the-advantages-of-remodeling-your-kitchen/"
+          ]
+        },
+        {
+          "url": "https://kfedewabuilders.com/wp-content/uploads/sites/240/2020/05/kitchen-1416383_1280-1024x682.jpg",
+          "type": "file",
+          "status": 404,
+          "error": "HTTP 404",
+          "foundOn": [
+            "https://kfedewabuilders.com/kitchen-cabinet-ideas-to-bring-life-to-your-kitchen/"
+          ]
+        },
+        {
+          "url": "https://kfedewabuilders.com/wp-content/uploads/sites/240/2020/05/kitchen-1872195_1280-1024x576.jpg",
+          "type": "file",
+          "status": 404,
+          "error": "HTTP 404",
+          "foundOn": [
+            "https://kfedewabuilders.com/kitchen-remodeling-how-to-get-started/"
+          ]
+        },
+        {
+          "url": "https://kfedewabuilders.com/wp-content/uploads/sites/240/2020/05/round-brown-wooden-table-with-chairs-inside-room-1668860-1024x684.jpg",
+          "type": "file",
+          "status": 404,
+          "error": "HTTP 404",
+          "foundOn": [
+            "https://kfedewabuilders.com/renovation-ideas-for-small-kitchens/"
+          ]
+        },
+        {
+          "url": "https://kfedewabuilders.com/wp-content/uploads/sites/240/2020/09/marble-3534940_1280-1-1024x1024.jpg",
+          "type": "file",
+          "status": 404,
+          "error": "HTTP 404",
+          "foundOn": [
+            "https://kfedewabuilders.com/porcelain-ceramic-and-glass-making-sense-of-kitchen-tile-materials/"
+          ]
+        },
+        {
+          "url": "https://kfedewabuilders.com/wp-content/uploads/sites/240/2020/09/pexels-bongkarn-thanyakij-3774094-1024x486.jpg",
+          "type": "file",
+          "status": 404,
+          "error": "HTTP 404",
+          "foundOn": [
+            "https://kfedewabuilders.com/granite-versus-quartz-what-is-the-best-countertop-upgrade/"
+          ]
+        },
+        {
+          "url": "https://kfedewabuilders.com/wp-content/uploads/sites/240/2020/09/pexels-mark-mccammon-2724749-1024x682.jpg",
+          "type": "file",
+          "status": 404,
+          "error": "HTTP 404",
+          "foundOn": [
+            "https://kfedewabuilders.com/tips-for-expanding-your-home-at-an-affordable-price/"
+          ]
+        },
+        {
+          "url": "https://kfedewabuilders.com/wp-content/uploads/sites/240/2020/09/pexels-terry-magallanes-2988860-1024x683.jpg",
+          "type": "file",
+          "status": 404,
+          "error": "HTTP 404",
+          "foundOn": [
+            "https://kfedewabuilders.com/considerations-to-make-when-replacing-windows-in-a-ranch-style-home/"
+          ]
+        },
+        {
+          "url": "https://kfedewabuilders.com/wp-content/uploads/sites/240/2021/01/bigstock-Two-Story-House-Exterior-Back-30616646-min-1024x683.jpg",
+          "type": "file",
+          "status": 404,
+          "error": "HTTP 404",
+          "foundOn": [
+            "https://kfedewabuilders.com/second-story-addition-what-to-think-about/"
+          ]
+        },
+        {
+          "url": "https://kfedewabuilders.com/wp-content/uploads/sites/240/2021/01/pool-4818903_1280-1024x682.jpg",
+          "type": "file",
+          "status": 404,
+          "error": "HTTP 404",
+          "foundOn": [
+            "https://kfedewabuilders.com/is-a-four-season-sunroom-kit-right-for-you/"
+          ]
+        },
+        {
+          "url": "https://kfedewabuilders.com/wp-content/uploads/sites/240/2021/01/porch-1046156_12801-1024x685.jpg",
+          "type": "file",
+          "status": 404,
+          "error": "HTTP 404",
+          "foundOn": [
+            "https://kfedewabuilders.com/why-you-should-invest-in-a-four-seasons-sunroom/"
+          ]
+        },
+        {
+          "url": "https://kfedewabuilders.com/wp-content/uploads/sites/240/2021/05/bigstock-Spacious-Basement-Room-Interio-145202801-1024x683.jpg",
+          "type": "file",
+          "status": 404,
+          "error": "HTTP 404",
+          "foundOn": [
+            "https://kfedewabuilders.com/5-ideas-to-add-value-to-your-home-with-basement-remodeling/"
+          ]
+        },
+        {
+          "url": "https://kfedewabuilders.com/wp-content/uploads/sites/240/2021/06/Kitchen-85.jpg",
+          "type": "file",
+          "status": 404,
+          "error": "HTTP 404",
+          "foundOn": [
+            "https://kfedewabuilders.com/a-checklist-for-kitchen-remodeling-planning/"
+          ]
+        },
+        {
+          "url": "https://kfedewabuilders.com/wp-content/uploads/sites/240/2021/10/bigstock-An-Old-Attic-Transformed-Into-113240321.jpg",
+          "type": "file",
+          "status": 404,
+          "error": "HTTP 404",
+          "foundOn": [
+            "https://kfedewabuilders.com/add-extra-square-footage-to-your-home-with-an-attic-transformation/"
+          ]
+        },
+        {
+          "url": "https://kfedewabuilders.com/wp-content/uploads/sites/240/2021/10/bigstock-Kitchen-in-the-basement-10368137-1024x683.jpg",
+          "type": "file",
+          "status": 404,
+          "error": "HTTP 404",
+          "foundOn": [
+            "https://kfedewabuilders.com/top-ideas-for-basement-remodeling/"
+          ]
+        },
+        {
+          "url": "https://kfedewabuilders.com/wp-content/uploads/sites/240/2021/10/bigstock-Room-Interior-And-Construction-235326364-1024x683.jpg",
+          "type": "file",
+          "status": 404,
+          "error": "HTTP 404",
+          "foundOn": [
+            "https://kfedewabuilders.com/what-you-should-know-about-interior-remodeling/"
+          ]
+        }
+      ],
       "missingOnServer": [],
-      "cachedFilesChecked": 1866,
-      "durationMs": 264501,
-      "checkedAt": "2026-12-18T10:24:47.965Z"
+      "cachedFilesChecked": 182,
+      "durationMs": 200160,
+      "checkedAt": "2026-12-19T10:22:38.276Z"
     },
     {
       "name": "Looking Glass Brewing Company",
@@ -219,8 +391,8 @@
       "broken": [],
       "missingOnServer": [],
       "cachedFilesChecked": 0,
-      "durationMs": 2278,
-      "checkedAt": "2026-12-18T10:20:25.742Z"
+      "durationMs": 1620,
+      "checkedAt": "2026-12-19T10:19:19.737Z"
     },
     {
       "name": "Mid-America Solar",
@@ -231,9 +403,9 @@
       "truncated": false,
       "broken": [],
       "missingOnServer": [],
-      "cachedFilesChecked": 52,
-      "durationMs": 14398,
-      "checkedAt": "2026-12-18T10:20:37.863Z"
+      "cachedFilesChecked": 155,
+      "durationMs": 9341,
+      "checkedAt": "2026-12-19T10:19:27.458Z"
     },
     {
       "name": "Monroe Asphalt Company",
@@ -245,8 +417,8 @@
       "broken": [],
       "missingOnServer": [],
       "cachedFilesChecked": 0,
-      "durationMs": 430,
-      "checkedAt": "2026-12-18T10:24:48.396Z"
+      "durationMs": 1189,
+      "checkedAt": "2026-12-19T10:22:39.466Z"
     },
     {
       "name": "MorrisCRM",
@@ -258,8 +430,8 @@
       "broken": [],
       "missingOnServer": [],
       "cachedFilesChecked": 0,
-      "durationMs": 2466,
-      "checkedAt": "2026-12-18T10:24:50.432Z"
+      "durationMs": 1821,
+      "checkedAt": "2026-12-19T10:22:40.098Z"
     },
     {
       "name": "Mr. Asphalt",
@@ -271,21 +443,21 @@
       "broken": [],
       "missingOnServer": [],
       "cachedFilesChecked": 0,
-      "durationMs": 7479,
-      "checkedAt": "2026-12-18T10:24:55.446Z"
+      "durationMs": 4829,
+      "checkedAt": "2026-12-19T10:22:43.107Z"
     },
     {
       "name": "Northwoods Whitetails",
       "url": "https://www.northwoodswhitetails.com/",
       "platform": "Shopify",
-      "pagesScanned": 88,
-      "linksChecked": 692,
+      "pagesScanned": 90,
+      "linksChecked": 705,
       "truncated": false,
       "broken": [],
       "missingOnServer": [],
-      "cachedFilesChecked": 523,
-      "durationMs": 31552,
-      "checkedAt": "2026-12-18T10:25:26.998Z"
+      "cachedFilesChecked": 607,
+      "durationMs": 16147,
+      "checkedAt": "2026-12-19T10:22:59.254Z"
     },
     {
       "name": "O'Connell Recruiting",
@@ -297,8 +469,8 @@
       "broken": [],
       "missingOnServer": [],
       "cachedFilesChecked": 0,
-      "durationMs": 769,
-      "checkedAt": "2026-12-18T10:24:56.216Z"
+      "durationMs": 973,
+      "checkedAt": "2026-12-19T10:22:44.081Z"
     },
     {
       "name": "Olympian Tool",
@@ -309,9 +481,9 @@
       "truncated": false,
       "broken": [],
       "missingOnServer": [],
-      "cachedFilesChecked": 13,
-      "durationMs": 7478,
-      "checkedAt": "2026-12-18T10:25:02.926Z"
+      "cachedFilesChecked": 82,
+      "durationMs": 5554,
+      "checkedAt": "2026-12-19T10:22:48.662Z"
     },
     {
       "name": "Open Door Real Estate & Management",
@@ -323,8 +495,8 @@
       "broken": [],
       "missingOnServer": [],
       "cachedFilesChecked": 59,
-      "durationMs": 6703,
-      "checkedAt": "2026-12-18T10:25:33.701Z"
+      "durationMs": 5734,
+      "checkedAt": "2026-12-19T10:23:04.988Z"
     },
     {
       "name": "Premier Pavements",
@@ -336,8 +508,8 @@
       "broken": [],
       "missingOnServer": [],
       "cachedFilesChecked": 0,
-      "durationMs": 695,
-      "checkedAt": "2026-12-18T10:25:27.693Z"
+      "durationMs": 1036,
+      "checkedAt": "2026-12-19T10:23:00.291Z"
     },
     {
       "name": "Quality Solar",
@@ -348,9 +520,9 @@
       "truncated": false,
       "broken": [],
       "missingOnServer": [],
-      "cachedFilesChecked": 50,
-      "durationMs": 8413,
-      "checkedAt": "2026-12-18T10:25:35.412Z"
+      "cachedFilesChecked": 61,
+      "durationMs": 6279,
+      "checkedAt": "2026-12-19T10:23:05.534Z"
     },
     {
       "name": "Redwing Car Wash",
@@ -362,8 +534,8 @@
       "broken": [],
       "missingOnServer": [],
       "cachedFilesChecked": 0,
-      "durationMs": 521,
-      "checkedAt": "2026-12-18T10:25:35.933Z"
+      "durationMs": 596,
+      "checkedAt": "2026-12-19T10:23:06.130Z"
     },
     {
       "name": "RSI Home Improvement",
@@ -375,21 +547,21 @@
       "broken": [],
       "missingOnServer": [],
       "cachedFilesChecked": 0,
-      "durationMs": 1376,
-      "checkedAt": "2026-12-18T10:25:36.788Z"
+      "durationMs": 3611,
+      "checkedAt": "2026-12-19T10:23:09.146Z"
     },
     {
       "name": "Saylor-Beall",
       "url": "https://www.saylor-beall.com/",
       "platform": "WordPress",
       "pagesScanned": 60,
-      "linksChecked": 355,
+      "linksChecked": 356,
       "truncated": false,
       "broken": [],
       "missingOnServer": [],
       "cachedFilesChecked": 0,
-      "durationMs": 21514,
-      "checkedAt": "2026-12-18T10:25:56.927Z"
+      "durationMs": 7885,
+      "checkedAt": "2026-12-19T10:23:13.420Z"
     },
     {
       "name": "Schneider Concrete",
@@ -401,21 +573,21 @@
       "broken": [],
       "missingOnServer": [],
       "cachedFilesChecked": 0,
-      "durationMs": 615,
-      "checkedAt": "2026-12-18T10:25:57.543Z"
+      "durationMs": 669,
+      "checkedAt": "2026-12-19T10:23:14.089Z"
     },
     {
       "name": "Somerset Painting & Home Improvements",
       "url": "https://somersetpainting.com/",
       "platform": "WordPress",
-      "pagesScanned": 240,
-      "linksChecked": 434,
+      "pagesScanned": 467,
+      "linksChecked": 675,
       "truncated": false,
       "broken": [],
       "missingOnServer": [],
-      "cachedFilesChecked": 17,
-      "durationMs": 42280,
-      "checkedAt": "2026-12-18T10:26:39.209Z"
+      "cachedFilesChecked": 114,
+      "durationMs": 45662,
+      "checkedAt": "2026-12-19T10:23:59.083Z"
     },
     {
       "name": "Stripe King",
@@ -427,8 +599,8 @@
       "broken": [],
       "missingOnServer": [],
       "cachedFilesChecked": 0,
-      "durationMs": 588,
-      "checkedAt": "2026-12-18T10:25:57.517Z"
+      "durationMs": 6061,
+      "checkedAt": "2026-12-19T10:23:19.482Z"
     },
     {
       "name": "United Solar Solutions",
@@ -439,9 +611,9 @@
       "truncated": false,
       "broken": [],
       "missingOnServer": [],
-      "cachedFilesChecked": 25,
-      "durationMs": 5038,
-      "checkedAt": "2026-12-18T10:26:44.247Z"
+      "cachedFilesChecked": 54,
+      "durationMs": 6665,
+      "checkedAt": "2026-12-19T10:24:05.748Z"
     },
     {
       "name": "West Property Services",
@@ -452,9 +624,9 @@
       "truncated": false,
       "broken": [],
       "missingOnServer": [],
-      "cachedFilesChecked": 5,
-      "durationMs": 7469,
-      "checkedAt": "2026-12-18T10:26:46.679Z"
+      "cachedFilesChecked": 93,
+      "durationMs": 7633,
+      "checkedAt": "2026-12-19T10:24:06.717Z"
     }
   ]
 }
