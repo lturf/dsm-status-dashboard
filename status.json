@@ -5,19 +5,19 @@
     "platform": "WordPress",
     "status": "up",
     "statusCode": 200,
-    "responseTime": 198,
+    "responseTime": 273,
     "error": null,
-    "checkedAt": "2026-12-21T10:20:17.876Z"
+    "checkedAt": "2026-12-21T10:30:22.518Z"
   },
   {
     "name": "Apparatus Central Repair",
     "url": "https://apparatuscr.com/",
     "platform": "MorrisCRM",
-    "status": "down",
-    "statusCode": 403,
-    "responseTime": 132,
-    "error": "HTTP 403",
-    "checkedAt": "2026-12-21T10:20:17.871Z"
+    "status": "up",
+    "statusCode": 200,
+    "responseTime": 218,
+    "error": null,
+    "checkedAt": "2026-12-21T10:30:22.608Z"
   },
   {
     "name": "Apple Barrel Cider Mill",
@@ -25,39 +25,39 @@
     "platform": "Shopify",
     "status": "up",
     "statusCode": 200,
-    "responseTime": 301,
+    "responseTime": 319,
     "error": null,
-    "checkedAt": "2026-12-21T10:20:18.032Z"
+    "checkedAt": "2026-12-21T10:30:22.706Z"
   },
   {
     "name": "Bellingar Packing",
     "url": "https://bellingarpacking.com/",
     "platform": "MorrisCRM",
-    "status": "down",
-    "statusCode": 403,
-    "responseTime": 154,
-    "error": "HTTP 403",
-    "checkedAt": "2026-12-21T10:20:17.882Z"
+    "status": "up",
+    "statusCode": 200,
+    "responseTime": 1178,
+    "error": null,
+    "checkedAt": "2026-12-21T10:30:23.570Z"
   },
   {
     "name": "C L Asphalt Maintenance",
     "url": "https://cl-asphalt.com/",
     "platform": "MorrisCRM",
-    "status": "down",
-    "statusCode": 403,
-    "responseTime": 174,
-    "error": "HTTP 403",
-    "checkedAt": "2026-12-21T10:20:17.900Z"
+    "status": "up",
+    "statusCode": 200,
+    "responseTime": 253,
+    "error": null,
+    "checkedAt": "2026-12-21T10:30:22.642Z"
   },
   {
     "name": "Crooked Tine Ranch",
     "url": "https://crookedtineranch.com/",
     "platform": "MorrisCRM",
-    "status": "down",
-    "statusCode": 403,
-    "responseTime": 83,
-    "error": "HTTP 403",
-    "checkedAt": "2026-12-21T10:20:18.116Z"
+    "status": "up",
+    "statusCode": 200,
+    "responseTime": 161,
+    "error": null,
+    "checkedAt": "2026-12-21T10:30:23.739Z"
   },
   {
     "name": "Dave Netti Homes",
@@ -65,19 +65,19 @@
     "platform": "WordPress",
     "status": "up",
     "statusCode": 200,
-    "responseTime": 110,
+    "responseTime": 131,
     "error": null,
-    "checkedAt": "2026-12-21T10:20:18.148Z"
+    "checkedAt": "2026-12-21T10:30:23.706Z"
   },
   {
     "name": "Delight Builder Services",
     "url": "https://delightbuilderservices.com/",
     "platform": "MorrisCRM",
-    "status": "down",
-    "statusCode": 403,
-    "responseTime": 98,
-    "error": "HTTP 403",
-    "checkedAt": "2026-12-21T10:20:18.133Z"
+    "status": "up",
+    "statusCode": 200,
+    "responseTime": 222,
+    "error": null,
+    "checkedAt": "2026-12-21T10:30:23.797Z"
   },
   {
     "name": "Delight Remodel & Design",
@@ -85,9 +85,9 @@
     "platform": "WordPress",
     "status": "up",
     "statusCode": 200,
-    "responseTime": 139,
+    "responseTime": 196,
     "error": null,
-    "checkedAt": "2026-12-21T10:20:18.177Z"
+    "checkedAt": "2026-12-21T10:30:23.771Z"
   },
   {
     "name": "Design Squad Media",
@@ -95,9 +95,9 @@
     "platform": "WordPress",
     "status": "up",
     "statusCode": 200,
-    "responseTime": 125,
+    "responseTime": 237,
     "error": null,
-    "checkedAt": "2026-12-21T10:20:18.172Z"
+    "checkedAt": "2026-12-21T10:30:23.818Z"
   },
   {
     "name": "Doerr Real Estate & Management",
@@ -105,19 +105,19 @@
     "platform": "WordPress",
     "status": "up",
     "statusCode": 200,
-    "responseTime": 1768,
+    "responseTime": 2123,
     "error": null,
-    "checkedAt": "2026-12-21T10:20:19.949Z"
+    "checkedAt": "2026-12-21T10:30:25.943Z"
   },
   {
     "name": "Dynamic Outdoor Services",
     "url": "https://dynamicoutdoorservicesmi.com/",
     "platform": "MorrisCRM",
-    "status": "down",
-    "statusCode": 403,
-    "responseTime": 73,
-    "error": "HTTP 403",
-    "checkedAt": "2026-12-21T10:20:18.252Z"
+    "status": "up",
+    "statusCode": 200,
+    "responseTime": 165,
+    "error": null,
+    "checkedAt": "2026-12-21T10:30:23.992Z"
   },
   {
     "name": "Exclusive Physical Therapy",
@@ -125,9 +125,9 @@
     "platform": "WordPress",
     "status": "up",
     "statusCode": 200,
-    "responseTime": 130,
+    "responseTime": 172,
     "error": null,
-    "checkedAt": "2026-12-21T10:20:18.315Z"
+    "checkedAt": "2026-12-21T10:30:23.996Z"
   },
   {
     "name": "FaithWorks CNA Academy",
@@ -135,19 +135,19 @@
     "platform": "WordPress",
     "status": "up",
     "statusCode": 200,
-    "responseTime": 148,
+    "responseTime": 179,
     "error": null,
-    "checkedAt": "2026-12-21T10:20:18.332Z"
+    "checkedAt": "2026-12-21T10:30:24.003Z"
   },
   {
     "name": "Herald Health",
     "url": "https://heraldhealth.org/",
     "platform": "MorrisCRM",
-    "status": "down",
-    "statusCode": 403,
-    "responseTime": 184,
-    "error": "HTTP 403",
-    "checkedAt": "2026-12-21T10:20:18.365Z"
+    "status": "up",
+    "statusCode": 200,
+    "responseTime": 285,
+    "error": null,
+    "checkedAt": "2026-12-21T10:30:24.111Z"
   },
   {
     "name": "K Fedewa",
@@ -155,19 +155,19 @@
     "platform": "WordPress",
     "status": "up",
     "statusCode": 200,
-    "responseTime": 86,
+    "responseTime": 120,
     "error": null,
-    "checkedAt": "2026-12-21T10:20:20.036Z"
+    "checkedAt": "2026-12-21T10:30:26.064Z"
   },
   {
     "name": "Looking Glass Brewing Company",
     "url": "https://lookingglassbrewingcompany.com/",
     "platform": "MorrisCRM",
-    "status": "down",
-    "statusCode": 403,
-    "responseTime": 82,
-    "error": "HTTP 403",
-    "checkedAt": "2026-12-21T10:20:20.033Z"
+    "status": "up",
+    "statusCode": 200,
+    "responseTime": 201,
+    "error": null,
+    "checkedAt": "2026-12-21T10:30:26.155Z"
   },
   {
     "name": "Mid-America Solar",
@@ -175,39 +175,39 @@
     "platform": "WordPress",
     "status": "up",
     "statusCode": 200,
-    "responseTime": 92,
+    "responseTime": 162,
     "error": null,
-    "checkedAt": "2026-12-21T10:20:20.045Z"
+    "checkedAt": "2026-12-21T10:30:26.109Z"
   },
   {
     "name": "Monroe Asphalt Company",
     "url": "https://monroeasphalt.com/",
     "platform": "MorrisCRM",
-    "status": "down",
-    "statusCode": 403,
-    "responseTime": 114,
-    "error": "HTTP 403",
-    "checkedAt": "2026-12-21T10:20:20.066Z"
+    "status": "up",
+    "statusCode": 200,
+    "responseTime": 266,
+    "error": null,
+    "checkedAt": "2026-12-21T10:30:26.216Z"
   },
   {
     "name": "MorrisCRM",
     "url": "https://morriscrm.com/",
     "platform": "MorrisCRM",
-    "status": "down",
-    "statusCode": 403,
-    "responseTime": 135,
-    "error": "HTTP 403",
-    "checkedAt": "2026-12-21T10:20:20.087Z"
+    "status": "up",
+    "statusCode": 200,
+    "responseTime": 318,
+    "error": null,
+    "checkedAt": "2026-12-21T10:30:26.270Z"
   },
   {
     "name": "Mr. Asphalt",
     "url": "https://mrasphalt.net/",
     "platform": "MorrisCRM",
-    "status": "down",
-    "statusCode": 403,
-    "responseTime": 68,
-    "error": "HTTP 403",
-    "checkedAt": "2026-12-21T10:20:20.156Z"
+    "status": "up",
+    "statusCode": 200,
+    "responseTime": 178,
+    "error": null,
+    "checkedAt": "2026-12-21T10:30:26.465Z"
   },
   {
     "name": "Northwoods Whitetails",
@@ -215,19 +215,19 @@
     "platform": "Shopify",
     "status": "up",
     "statusCode": 200,
-    "responseTime": 280,
+    "responseTime": 281,
     "error": null,
-    "checkedAt": "2026-12-21T10:20:20.378Z"
+    "checkedAt": "2026-12-21T10:30:26.561Z"
   },
   {
     "name": "O'Connell Recruiting",
     "url": "https://oconnell-recruiting.com/",
     "platform": "MorrisCRM",
-    "status": "down",
-    "statusCode": 403,
-    "responseTime": 119,
-    "error": "HTTP 403",
-    "checkedAt": "2026-12-21T10:20:20.208Z"
+    "status": "up",
+    "statusCode": 200,
+    "responseTime": 265,
+    "error": null,
+    "checkedAt": "2026-12-21T10:30:26.549Z"
   },
   {
     "name": "Olympian Tool",
@@ -235,9 +235,9 @@
     "platform": "WordPress",
     "status": "up",
     "statusCode": 200,
-    "responseTime": 136,
+    "responseTime": 200,
     "error": null,
-    "checkedAt": "2026-12-21T10:20:20.228Z"
+    "checkedAt": "2026-12-21T10:30:26.474Z"
   },
   {
     "name": "Open Door Real Estate & Management",
@@ -245,19 +245,19 @@
     "platform": "WordPress",
     "status": "up",
     "statusCode": 200,
-    "responseTime": 154,
+    "responseTime": 263,
     "error": null,
-    "checkedAt": "2026-12-21T10:20:20.245Z"
+    "checkedAt": "2026-12-21T10:30:26.538Z"
   },
   {
     "name": "Premier Pavements",
     "url": "https://www.premier-pavements.net/",
     "platform": "MorrisCRM",
-    "status": "down",
-    "statusCode": 403,
-    "responseTime": 85,
-    "error": "HTTP 403",
-    "checkedAt": "2026-12-21T10:20:20.464Z"
+    "status": "up",
+    "statusCode": 200,
+    "responseTime": 257,
+    "error": null,
+    "checkedAt": "2026-12-21T10:30:26.824Z"
   },
   {
     "name": "Quality Solar",
@@ -265,29 +265,29 @@
     "platform": "WordPress",
     "status": "up",
     "statusCode": 200,
-    "responseTime": 94,
+    "responseTime": 140,
     "error": null,
-    "checkedAt": "2026-12-21T10:20:20.477Z"
+    "checkedAt": "2026-12-21T10:30:26.705Z"
   },
   {
     "name": "Redwing Car Wash",
     "url": "https://redwingcarwash.com/",
     "platform": "MorrisCRM",
-    "status": "down",
-    "statusCode": 403,
-    "responseTime": 91,
-    "error": "HTTP 403",
-    "checkedAt": "2026-12-21T10:20:20.472Z"
+    "status": "up",
+    "statusCode": 200,
+    "responseTime": 299,
+    "error": null,
+    "checkedAt": "2026-12-21T10:30:26.872Z"
   },
   {
     "name": "RSI Home Improvement",
     "url": "https://rsihomeimprovement.com/",
     "platform": "MorrisCRM",
-    "status": "down",
-    "statusCode": 403,
-    "responseTime": 125,
-    "error": "HTTP 403",
-    "checkedAt": "2026-12-21T10:20:20.506Z"
+    "status": "up",
+    "statusCode": 200,
+    "responseTime": 295,
+    "error": null,
+    "checkedAt": "2026-12-21T10:30:26.867Z"
   },
   {
     "name": "Saylor-Beall",
@@ -295,19 +295,19 @@
     "platform": "WordPress",
     "status": "up",
     "statusCode": 200,
-    "responseTime": 251,
+    "responseTime": 1614,
     "error": null,
-    "checkedAt": "2026-12-21T10:20:20.656Z"
+    "checkedAt": "2026-12-21T10:30:28.236Z"
   },
   {
     "name": "Schneider Concrete",
     "url": "https://schneiderconcrete.com/",
     "platform": "MorrisCRM",
-    "status": "down",
-    "statusCode": 403,
-    "responseTime": 78,
-    "error": "HTTP 403",
-    "checkedAt": "2026-12-21T10:20:20.735Z"
+    "status": "up",
+    "statusCode": 200,
+    "responseTime": 462,
+    "error": null,
+    "checkedAt": "2026-12-21T10:30:28.703Z"
   },
   {
     "name": "Somerset Painting & Home Improvements",
@@ -315,19 +315,19 @@
     "platform": "WordPress",
     "status": "up",
     "statusCode": 200,
-    "responseTime": 86,
+    "responseTime": 114,
     "error": null,
-    "checkedAt": "2026-12-21T10:20:20.747Z"
+    "checkedAt": "2026-12-21T10:30:28.354Z"
   },
   {
     "name": "Stripe King",
     "url": "https://stripekingllc.com/",
     "platform": "MorrisCRM",
-    "status": "down",
-    "statusCode": 403,
-    "responseTime": 117,
-    "error": "HTTP 403",
-    "checkedAt": "2026-12-21T10:20:20.775Z"
+    "status": "up",
+    "statusCode": 200,
+    "responseTime": 228,
+    "error": null,
+    "checkedAt": "2026-12-21T10:30:28.469Z"
   },
   {
     "name": "United Solar Solutions",
@@ -335,9 +335,9 @@
     "platform": "WordPress",
     "status": "up",
     "statusCode": 200,
-    "responseTime": 135,
+    "responseTime": 202,
     "error": null,
-    "checkedAt": "2026-12-21T10:20:20.801Z"
+    "checkedAt": "2026-12-21T10:30:28.445Z"
   },
   {
     "name": "West Property Services",
@@ -345,8 +345,8 @@
     "platform": "WordPress",
     "status": "up",
     "statusCode": 200,
-    "responseTime": 167,
+    "responseTime": 238,
     "error": null,
-    "checkedAt": "2026-12-21T10:20:20.829Z"
+    "checkedAt": "2026-12-21T10:30:28.480Z"
   }
 ]
