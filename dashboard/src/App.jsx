@@ -45,14 +45,20 @@ function BrokenLinks({ linkScan }) {
   if (!linkScan) return null;
 
   if (linkScan.scanError) {
-    return <p className="links-meta">Link scan failed: {linkScan.scanError}</p>;
+    const blocked = linkScan.scanError.startsWith("Scan blocked");
+    return (
+      <p className={`links-meta ${blocked ? "links-blocked" : ""}`}>
+        {blocked ? `Link scan couldn't run: ${linkScan.scanError.replace("Scan blocked", "blocked")}` : `Link scan failed: ${linkScan.scanError}`}
+      </p>
+    );
   }
 
   const { broken, pagesScanned, checkedAt } = linkScan;
   const missing = linkScan.missingOnServer || [];
   const scannedText =
     `${pagesScanned} page${pagesScanned === 1 ? "" : "s"} scanned ${new Date(checkedAt).toLocaleDateString()}` +
-    (linkScan.truncated ? " (page limit reached, not all pages checked)" : "");
+    (linkScan.truncated ? " (page limit reached, not all pages checked)" : "") +
+    (linkScan.blockedPages ? ` (${linkScan.blockedPages} page${linkScan.blockedPages > 1 ? "s" : ""} blocked the scanner)` : "");
 
   if (broken.length === 0 && missing.length === 0) {
     return <p className="links-meta links-ok">No broken links · {scannedText}</p>;
@@ -92,16 +98,18 @@ function BrokenLinks({ linkScan }) {
 }
 
 function StatusCard({ site, linkScan }) {
-  const isUp = site.status === "up";
+  const state = site.status === "up" ? "up" : site.status === "blocked" ? "blocked" : "down";
+  const label = { up: "Online", blocked: "Can't check", down: "Down" }[state];
+  const dot = { up: "online", blocked: "blocked", down: "offline" }[state];
 
   return (
-    <div className={`status-card ${isUp ? "up" : "down"}`}>
+    <div className={`status-card ${state}`}>
       <a href={site.url} target="_blank" rel="noopener noreferrer" className="card-link">
         <div className="card-header">
           <h2 className="site-name">{site.name}</h2>
-          <span className={`status-label ${isUp ? "online" : "offline"}`}>
-            <span className={`status-dot ${isUp ? "online" : "offline"}`}></span>
-            {isUp ? "Online" : "Down"}
+          <span className={`status-label ${dot}`}>
+            <span className={`status-dot ${dot}`}></span>
+            {label}
           </span>
         </div>
 
@@ -109,7 +117,13 @@ function StatusCard({ site, linkScan }) {
         <p className="site-meta">
           Response time: {site.responseTime ? `${site.responseTime}ms` : "N/A"}
         </p>
-        {site.error && <p className="error-text">Error: {site.error}</p>}
+        {state === "blocked" ? (
+          <p className="blocked-text">
+            {site.error}. The site is probably fine for visitors, but the monitor can&apos;t check it.
+          </p>
+        ) : (
+          site.error && <p className="error-text">Error: {site.error}</p>
+        )}
         <p className="time-checked">Last checked: {new Date(site.checkedAt).toLocaleString()}</p>
       </a>
 
@@ -147,6 +161,7 @@ export default function App() {
   }, []);
 
   const downCount = sites.filter((s) => s.status === "down").length;
+  const blockedCount = sites.filter((s) => s.status === "blocked").length;
   const brokenLinkCount = Object.values(linkScans).reduce(
     (sum, scan) => sum + (scan.broken?.length || 0),
     0,
@@ -165,7 +180,15 @@ export default function App() {
         <p className={`summary-text ${downCount > 0 ? "summary-down" : "summary-up"}`}>
           {downCount > 0
             ? `${downCount} site${downCount > 1 ? "s are" : " is"} down`
-            : "All sites are online"}
+            : blockedCount > 0
+              ? "No sites are down"
+              : "All sites are online"}
+          {blockedCount > 0 && (
+            <span className="summary-blocked">
+              {" "}
+              · {blockedCount} site{blockedCount > 1 ? "s" : ""} can&apos;t be checked (monitor blocked)
+            </span>
+          )}
           {brokenLinkCount > 0 && (
             <span className="summary-links">
               {" "}
@@ -188,9 +211,8 @@ export default function App() {
       <div className={"status-grid"}>
         {[...sites]
           .sort((a, b) => {
-            if (a.status === "down" && b.status !== "down") return -1;
-            if (a.status !== "down" && b.status === "down") return 1;
-            return 0;
+            const rank = { down: 0, blocked: 1 };
+            return (rank[a.status] ?? 2) - (rank[b.status] ?? 2);
           })
           .map((site) => (
             <StatusCard key={site.url} site={site} linkScan={linkScans[site.url]} />

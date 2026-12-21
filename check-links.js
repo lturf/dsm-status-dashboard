@@ -175,11 +175,18 @@ async function fetchUrl(url, { wantBody }) {
     }
 
     const cacheStatus = (res.headers.get("cf-cache-status") || "").toUpperCase() || null;
-    return { status: res.status, error: null, finalUrl: res.url || url, contentType, html, cacheStatus };
+    const challenged = (res.headers.get("cf-mitigated") || "").toLowerCase() === "challenge";
+    return { status: res.status, error: null, finalUrl: res.url || url, contentType, html, cacheStatus, challenged };
   } catch (err) {
     const error = err.name === "TimeoutError" ? "Timeout" : err.cause?.code || err.message;
     return { status: null, error, finalUrl: url, contentType: "" };
   }
+}
+
+// The site (or its firewall) refused the scanner, rather than the page being missing.
+const BLOCKED_STATUSES = new Set([403, 429]);
+function isBlockedResponse(result) {
+  return !result.error && (BLOCKED_STATUSES.has(result.status) || result.challenged);
 }
 
 function isBroken(result, site) {
@@ -271,9 +278,15 @@ async function scanSite(site) {
   await Promise.all(Array.from({ length: CONCURRENCY_PER_SITE }, crawlWorker));
   if (pageQueue.length) truncated = true;
 
+  // If the site refuses the scanner at the homepage, nothing was really
+  // scanned: report that instead of a misleading "no broken links".
+  const home = seen.get(startUrl).result;
+  if (isBlockedResponse(home)) {
+    throw new Error(`Scan blocked by the site (HTTP ${home.status}${home.challenged ? ", bot challenge" : ""})`);
+  }
+
   // If the homepage itself is unreachable, that's an outage (the 10-minute
   // status check already alerts on it), not a broken link.
-  const home = seen.get(startUrl).result;
   if (isBroken(home, site)) {
     throw new Error(`Homepage unreachable (${home.error || `HTTP ${home.status}`})`);
   }
@@ -343,11 +356,17 @@ async function scanSite(site) {
     }))
     .sort((a, b) => a.url.localeCompare(b.url));
 
+  // Pages the crawler was refused partway through (e.g. rate limiting kicked in).
+  const blockedPages = [...seen.values()].filter(
+    (e) => e.kind === "link" && e.result && isBlockedResponse(e.result),
+  ).length;
+
   return {
     name: site.name,
     url: site.url,
     platform: site.platform,
     pagesScanned,
+    blockedPages,
     linksChecked: seen.size,
     truncated,
     broken,
