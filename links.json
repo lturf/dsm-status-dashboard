@@ -1,5 +1,5 @@
 {
-  "checkedAt": "2026-12-20T10:27:09.273Z",
+  "checkedAt": "2026-12-21T10:25:43.480Z",
   "sites": [
     {
       "name": "AgroExpo",
@@ -10,22 +10,22 @@
       "truncated": false,
       "broken": [],
       "missingOnServer": [],
-      "cachedFilesChecked": 404,
-      "durationMs": 63331,
-      "checkedAt": "2026-12-20T10:18:18.511Z"
+      "cachedFilesChecked": 399,
+      "durationMs": 51244,
+      "checkedAt": "2026-12-21T10:18:07.352Z"
     },
     {
       "name": "Apparatus Central Repair",
       "url": "https://apparatuscr.com/",
       "platform": "MorrisCRM",
-      "pagesScanned": 11,
-      "linksChecked": 11,
+      "pagesScanned": 1,
+      "linksChecked": 1,
       "truncated": false,
       "broken": [],
       "missingOnServer": [],
       "cachedFilesChecked": 0,
-      "durationMs": 1637,
-      "checkedAt": "2026-12-20T10:17:16.860Z"
+      "durationMs": 213,
+      "checkedAt": "2026-12-21T10:17:16.357Z"
     },
     {
       "name": "Apple Barrel Cider Mill",
@@ -36,48 +36,48 @@
       "truncated": false,
       "broken": [],
       "missingOnServer": [],
-      "cachedFilesChecked": 592,
-      "durationMs": 71389,
-      "checkedAt": "2026-12-20T10:18:26.614Z"
+      "cachedFilesChecked": 834,
+      "durationMs": 31782,
+      "checkedAt": "2026-12-21T10:17:47.927Z"
     },
     {
       "name": "Bellingar Packing",
       "url": "https://bellingarpacking.com/",
       "platform": "MorrisCRM",
-      "pagesScanned": 16,
-      "linksChecked": 16,
+      "pagesScanned": 1,
+      "linksChecked": 1,
       "truncated": false,
       "broken": [],
       "missingOnServer": [],
       "cachedFilesChecked": 0,
-      "durationMs": 1760,
-      "checkedAt": "2026-12-20T10:18:28.375Z"
+      "durationMs": 102,
+      "checkedAt": "2026-12-21T10:18:07.454Z"
     },
     {
       "name": "C L Asphalt Maintenance",
       "url": "https://cl-asphalt.com/",
       "platform": "MorrisCRM",
-      "pagesScanned": 7,
-      "linksChecked": 7,
+      "pagesScanned": 1,
+      "linksChecked": 1,
       "truncated": false,
       "broken": [],
       "missingOnServer": [],
       "cachedFilesChecked": 0,
-      "durationMs": 674,
-      "checkedAt": "2026-12-20T10:18:27.290Z"
+      "durationMs": 152,
+      "checkedAt": "2026-12-21T10:18:07.505Z"
     },
     {
       "name": "Crooked Tine Ranch",
       "url": "https://crookedtineranch.com/",
       "platform": "MorrisCRM",
-      "pagesScanned": 8,
-      "linksChecked": 8,
+      "pagesScanned": 1,
+      "linksChecked": 1,
       "truncated": false,
       "broken": [],
       "missingOnServer": [],
       "cachedFilesChecked": 0,
-      "durationMs": 605,
-      "checkedAt": "2026-12-20T10:18:27.221Z"
+      "durationMs": 151,
+      "checkedAt": "2026-12-21T10:18:07.505Z"
     },
     {
       "name": "Dave Netti Homes",
@@ -88,54 +88,35 @@
       "truncated": false,
       "broken": [],
       "missingOnServer": [],
-      "cachedFilesChecked": 21,
-      "durationMs": 9103,
-      "checkedAt": "2026-12-20T10:18:37.479Z"
+      "cachedFilesChecked": 56,
+      "durationMs": 12260,
+      "checkedAt": "2026-12-21T10:18:19.765Z"
     },
     {
       "name": "Delight Builder Services",
       "url": "https://delightbuilderservices.com/",
       "platform": "MorrisCRM",
-      "pagesScanned": 8,
-      "linksChecked": 8,
+      "pagesScanned": 1,
+      "linksChecked": 1,
       "truncated": false,
       "broken": [],
       "missingOnServer": [],
       "cachedFilesChecked": 0,
-      "durationMs": 576,
-      "checkedAt": "2026-12-20T10:18:28.952Z"
+      "durationMs": 101,
+      "checkedAt": "2026-12-21T10:18:07.606Z"
     },
     {
       "name": "Delight Remodel & Design",
       "url": "https://delightremodel.com/",
       "platform": "WordPress",
-      "pagesScanned": 144,
-      "linksChecked": 1150,
+      "pagesScanned": 162,
+      "linksChecked": 1344,
       "truncated": false,
-      "broken": [
-        {
-          "url": "https://delightremodel.com/wp-content/uploads/2020/09/Delight-In-Designs-Interior-Design-Remodel-Grand-Rapids-MI-West-Michigan-Stylizing-Spaces-Blog-Are-You-Blue_-Finding-The-Perfect-Interior-Design-Color-Scheme-CONSIDER-LIGHTING-768x512.png",
-          "type": "file",
-          "status": 404,
-          "error": "HTTP 404",
-          "foundOn": [
-            "https://delightremodel.com/are-you-blue-finding-the-perfect-interior-design-color-scheme/"
-          ]
-        },
-        {
-          "url": "https://delightremodel.com/wp-content/uploads/2020/09/Delight-In-Designs-Interior-Design-Remodel-Grand-Rapids-MI-West-Michigan-Stylizing-Spaces-Blog-Are-You-Blue_-Finding-The-Perfect-Interior-Design-Color-Scheme-CONSIDER-LIGHTING.png",
-          "type": "file",
-          "status": 404,
-          "error": "HTTP 404",
-          "foundOn": [
-            "https://delightremodel.com/are-you-blue-finding-the-perfect-interior-design-color-scheme/"
-          ]
-        }
-      ],
+      "broken": [],
       "missingOnServer": [],
-      "cachedFilesChecked": 453,
-      "durationMs": 76487,
-      "checkedAt": "2026-12-20T10:19:44.864Z"
+      "cachedFilesChecked": 1016,
+      "durationMs": 86141,
+      "checkedAt": "2026-12-21T10:19:33.647Z"
     },
     {
       "name": "Design Squad Media",
@@ -146,9 +127,9 @@
       "truncated": false,
       "broken": [],
       "missingOnServer": [],
-      "cachedFilesChecked": 110,
-      "durationMs": 22209,
-      "checkedAt": "2026-12-20T10:20:07.074Z"
+      "cachedFilesChecked": 193,
+      "durationMs": 20441,
+      "checkedAt": "2026-12-21T10:19:54.089Z"
     },
     {
       "name": "Doerr Real Estate & Management",
@@ -160,21 +141,21 @@
       "broken": [],
       "missingOnServer": [],
       "cachedFilesChecked": 80,
-      "durationMs": 9034,
-      "checkedAt": "2026-12-20T10:19:53.899Z"
+      "durationMs": 8182,
+      "checkedAt": "2026-12-21T10:19:41.830Z"
     },
     {
       "name": "Dynamic Outdoor Services",
       "url": "https://dynamicoutdoorservicesmi.com/",
       "platform": "MorrisCRM",
-      "pagesScanned": 7,
-      "linksChecked": 7,
+      "pagesScanned": 1,
+      "linksChecked": 1,
       "truncated": false,
       "broken": [],
       "missingOnServer": [],
       "cachedFilesChecked": 0,
-      "durationMs": 676,
-      "checkedAt": "2026-12-20T10:19:45.542Z"
+      "durationMs": 204,
+      "checkedAt": "2026-12-21T10:19:33.853Z"
     },
     {
       "name": "Exclusive Physical Therapy",
@@ -185,9 +166,9 @@
       "truncated": false,
       "broken": [],
       "missingOnServer": [],
-      "cachedFilesChecked": 207,
-      "durationMs": 23388,
-      "checkedAt": "2026-12-20T10:20:30.462Z"
+      "cachedFilesChecked": 0,
+      "durationMs": 18808,
+      "checkedAt": "2026-12-21T10:20:12.897Z"
     },
     {
       "name": "FaithWorks CNA Academy",
@@ -199,47 +180,47 @@
       "broken": [],
       "missingOnServer": [],
       "cachedFilesChecked": 50,
-      "durationMs": 7101,
-      "checkedAt": "2026-12-20T10:20:14.176Z"
+      "durationMs": 6140,
+      "checkedAt": "2026-12-21T10:20:00.230Z"
     },
     {
       "name": "Herald Health",
       "url": "https://heraldhealth.org/",
       "platform": "MorrisCRM",
-      "pagesScanned": 9,
-      "linksChecked": 9,
+      "pagesScanned": 1,
+      "linksChecked": 1,
       "truncated": false,
       "broken": [],
       "missingOnServer": [],
       "cachedFilesChecked": 0,
-      "durationMs": 602,
-      "checkedAt": "2026-12-20T10:20:07.678Z"
+      "durationMs": 203,
+      "checkedAt": "2026-12-21T10:19:54.293Z"
     },
     {
       "name": "K Fedewa",
       "url": "https://kfedewabuilders.com/",
       "platform": "WordPress",
-      "pagesScanned": 156,
-      "linksChecked": 2008,
+      "pagesScanned": 158,
+      "linksChecked": 2031,
       "truncated": false,
       "broken": [],
       "missingOnServer": [],
-      "cachedFilesChecked": 1851,
-      "durationMs": 283713,
-      "checkedAt": "2026-12-20T10:25:14.176Z"
+      "cachedFilesChecked": 1871,
+      "durationMs": 238566,
+      "checkedAt": "2026-12-21T10:24:11.463Z"
     },
     {
       "name": "Looking Glass Brewing Company",
       "url": "https://lookingglassbrewingcompany.com/",
       "platform": "MorrisCRM",
-      "pagesScanned": 13,
-      "linksChecked": 13,
+      "pagesScanned": 1,
+      "linksChecked": 1,
       "truncated": false,
       "broken": [],
       "missingOnServer": [],
       "cachedFilesChecked": 0,
-      "durationMs": 1783,
-      "checkedAt": "2026-12-20T10:20:32.247Z"
+      "durationMs": 154,
+      "checkedAt": "2026-12-21T10:20:13.052Z"
     },
     {
       "name": "Mid-America Solar",
@@ -251,8 +232,8 @@
       "broken": [],
       "missingOnServer": [],
       "cachedFilesChecked": 155,
-      "durationMs": 18779,
-      "checkedAt": "2026-12-20T10:20:49.243Z"
+      "durationMs": 14000,
+      "checkedAt": "2026-12-21T10:20:26.899Z"
     },
     {
       "name": "Monroe Asphalt Company",
@@ -264,8 +245,8 @@
       "broken": [],
       "missingOnServer": [],
       "cachedFilesChecked": 0,
-      "durationMs": 567,
-      "checkedAt": "2026-12-20T10:25:14.743Z"
+      "durationMs": 981,
+      "checkedAt": "2026-12-21T10:24:12.444Z"
     },
     {
       "name": "MorrisCRM",
@@ -277,8 +258,8 @@
       "broken": [],
       "missingOnServer": [],
       "cachedFilesChecked": 0,
-      "durationMs": 3286,
-      "checkedAt": "2026-12-20T10:25:17.463Z"
+      "durationMs": 3157,
+      "checkedAt": "2026-12-21T10:24:14.621Z"
     },
     {
       "name": "Mr. Asphalt",
@@ -290,21 +271,21 @@
       "broken": [],
       "missingOnServer": [],
       "cachedFilesChecked": 0,
-      "durationMs": 10131,
-      "checkedAt": "2026-12-20T10:25:24.309Z"
+      "durationMs": 3451,
+      "checkedAt": "2026-12-21T10:24:14.915Z"
     },
     {
       "name": "Northwoods Whitetails",
       "url": "https://www.northwoodswhitetails.com/",
       "platform": "Shopify",
       "pagesScanned": 89,
-      "linksChecked": 702,
+      "linksChecked": 704,
       "truncated": false,
       "broken": [],
       "missingOnServer": [],
-      "cachedFilesChecked": 476,
-      "durationMs": 34965,
-      "checkedAt": "2026-12-20T10:25:59.274Z"
+      "cachedFilesChecked": 612,
+      "durationMs": 24204,
+      "checkedAt": "2026-12-21T10:24:39.119Z"
     },
     {
       "name": "O'Connell Recruiting",
@@ -316,8 +297,8 @@
       "broken": [],
       "missingOnServer": [],
       "cachedFilesChecked": 0,
-      "durationMs": 879,
-      "checkedAt": "2026-12-20T10:25:25.189Z"
+      "durationMs": 5696,
+      "checkedAt": "2026-12-21T10:24:20.612Z"
     },
     {
       "name": "Olympian Tool",
@@ -329,8 +310,8 @@
       "broken": [],
       "missingOnServer": [],
       "cachedFilesChecked": 82,
-      "durationMs": 10682,
-      "checkedAt": "2026-12-20T10:25:34.993Z"
+      "durationMs": 8417,
+      "checkedAt": "2026-12-21T10:24:23.333Z"
     },
     {
       "name": "Open Door Real Estate & Management",
@@ -342,8 +323,8 @@
       "broken": [],
       "missingOnServer": [],
       "cachedFilesChecked": 59,
-      "durationMs": 7775,
-      "checkedAt": "2026-12-20T10:26:07.050Z"
+      "durationMs": 6262,
+      "checkedAt": "2026-12-21T10:24:45.381Z"
     },
     {
       "name": "Premier Pavements",
@@ -355,8 +336,8 @@
       "broken": [],
       "missingOnServer": [],
       "cachedFilesChecked": 0,
-      "durationMs": 547,
-      "checkedAt": "2026-12-20T10:25:59.822Z"
+      "durationMs": 2499,
+      "checkedAt": "2026-12-21T10:24:41.619Z"
     },
     {
       "name": "Quality Solar",
@@ -367,9 +348,9 @@
       "truncated": false,
       "broken": [],
       "missingOnServer": [],
-      "cachedFilesChecked": 53,
-      "durationMs": 8863,
-      "checkedAt": "2026-12-20T10:26:08.139Z"
+      "cachedFilesChecked": 23,
+      "durationMs": 6738,
+      "checkedAt": "2026-12-21T10:24:45.859Z"
     },
     {
       "name": "Redwing Car Wash",
@@ -381,8 +362,8 @@
       "broken": [],
       "missingOnServer": [],
       "cachedFilesChecked": 0,
-      "durationMs": 1263,
-      "checkedAt": "2026-12-20T10:26:09.402Z"
+      "durationMs": 2563,
+      "checkedAt": "2026-12-21T10:24:48.423Z"
     },
     {
       "name": "RSI Home Improvement",
@@ -394,8 +375,8 @@
       "broken": [],
       "missingOnServer": [],
       "cachedFilesChecked": 0,
-      "durationMs": 1784,
-      "checkedAt": "2026-12-20T10:26:09.924Z"
+      "durationMs": 2090,
+      "checkedAt": "2026-12-21T10:24:47.950Z"
     },
     {
       "name": "Saylor-Beall",
@@ -407,8 +388,8 @@
       "broken": [],
       "missingOnServer": [],
       "cachedFilesChecked": 0,
-      "durationMs": 21135,
-      "checkedAt": "2026-12-20T10:26:29.276Z"
+      "durationMs": 17181,
+      "checkedAt": "2026-12-21T10:25:03.042Z"
     },
     {
       "name": "Schneider Concrete",
@@ -420,8 +401,8 @@
       "broken": [],
       "missingOnServer": [],
       "cachedFilesChecked": 0,
-      "durationMs": 2590,
-      "checkedAt": "2026-12-20T10:26:31.866Z"
+      "durationMs": 1089,
+      "checkedAt": "2026-12-21T10:25:04.132Z"
     },
     {
       "name": "Somerset Painting & Home Improvements",
@@ -432,9 +413,9 @@
       "truncated": false,
       "broken": [],
       "missingOnServer": [],
-      "cachedFilesChecked": 24,
-      "durationMs": 28927,
-      "checkedAt": "2026-12-20T10:26:58.204Z"
+      "cachedFilesChecked": 65,
+      "durationMs": 29726,
+      "checkedAt": "2026-12-21T10:25:32.769Z"
     },
     {
       "name": "Stripe King",
@@ -446,8 +427,8 @@
       "broken": [],
       "missingOnServer": [],
       "cachedFilesChecked": 0,
-      "durationMs": 696,
-      "checkedAt": "2026-12-20T10:26:29.974Z"
+      "durationMs": 2017,
+      "checkedAt": "2026-12-21T10:25:05.061Z"
     },
     {
       "name": "United Solar Solutions",
@@ -458,9 +439,9 @@
       "truncated": false,
       "broken": [],
       "missingOnServer": [],
-      "cachedFilesChecked": 3,
-      "durationMs": 4263,
-      "checkedAt": "2026-12-20T10:27:02.467Z"
+      "cachedFilesChecked": 16,
+      "durationMs": 5298,
+      "checkedAt": "2026-12-21T10:25:38.068Z"
     },
     {
       "name": "West Property Services",
@@ -472,8 +453,8 @@
       "broken": [],
       "missingOnServer": [],
       "cachedFilesChecked": 93,
-      "durationMs": 11068,
-      "checkedAt": "2026-12-20T10:27:09.273Z"
+      "durationMs": 10710,
+      "checkedAt": "2026-12-21T10:25:43.480Z"
     }
   ]
 }
