@@ -80,6 +80,7 @@
   display: flex;
   justify-content: space-between;
   align-items: center;
+  gap: 12px;
 }
 
 .site-name {
@@ -89,6 +90,8 @@
 
 .status-label {
   display: flex;
+  flex-shrink: 0;
+  white-space: nowrap;
   align-items: center;
   gap: 8px;
   font-weight: 200;
@@ -326,4 +329,38 @@
   color: #999;
   font-size: 12px;
   line-height: 1.4;
+}
+
+/* Sites whose firewall refused the monitor: not down, just can't be checked */
+
+.status-card.blocked {
+  border-color: rgba(160, 160, 170, 0.18);
+  border-style: dashed;
+}
+
+.status-card.blocked:hover {
+  box-shadow:
+    0 12px 36px rgba(0, 0, 0, 0.55),
+    0 0 24px rgba(160, 160, 170, 0.12);
+}
+
+.status-dot.blocked {
+  background-color: #8a8a94;
+  box-shadow: none;
+}
+
+.status-label.blocked {
+  color: #a8a8b3;
+}
+
+.blocked-text {
+  margin: 8px 0 0;
+  color: #a8a8b3;
+  font-size: 13px;
+  line-height: 1.4;
+}
+
+.summary-blocked,
+.links-blocked {
+  color: #a8a8b3;
 }

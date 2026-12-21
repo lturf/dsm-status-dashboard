@@ -43,6 +43,7 @@ https://lturf.github.io/dsm-status-dashboard/
 4. If a site goes down, a Slack alert is sent automatically.
 5. If a site comes back online, a recovery alert is sent automatically.
 6. Once a day, a separate broken-link scan crawls every site and reports broken links on the dashboard and in Slack.
+7. If a site's firewall refuses the monitor (HTTP 401/403/429 or a bot challenge), the site is shown as **"Can't check"** instead of down. See **Blocked Checks** below.
 
 
 
@@ -65,6 +66,23 @@ Example recovery alert:
 
 • Example Website (Shopify) — back online
 ```
+
+
+
+## Blocked Checks
+
+Sometimes a site's firewall or bot protection refuses the monitor's requests even though the site works fine for visitors. GitHub Actions runs on shared servers whose addresses are often flagged as bots. Without special handling, these look exactly like outages.
+
+When the uptime check gets **HTTP 401, 403 or 429**, or a Cloudflare bot challenge, the site is marked **blocked** instead of down:
+
+* The dashboard card turns gray with a dashed border and says **"Can't check"**. The summary line counts these separately from down sites.
+* The card shows which firewall answered when it can be told from the response headers (Cloudflare, Sucuri, Imunify360, Imperva, Akamai or the server name). That helps whoever manages the hosting allow the monitor through.
+* No per-site down or recovery alerts are sent. Instead, Slack gets **one heads-up listing all blocked sites, at most once every 24 hours**, however often the block switches on and off. The time of the last heads-up is stored in `monitor-state.json`.
+* If a blocked site then really goes down (timeouts, 5xx errors), the normal outage alert is still sent.
+
+The daily link scan handles this too: if a site refuses the scanner at the homepage, its card says the link scan couldn't run, instead of reporting "no broken links". If pages are refused partway through a crawl, the card shows how many.
+
+The real fix for a blocked site is to have its hosting let the monitor through, ideally by allowing requests that carry a secret header. Allowing all of GitHub's IP addresses isn't safe, because anyone running code on GitHub shares them.
 
 
 

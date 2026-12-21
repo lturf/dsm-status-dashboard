@@ -1,13 +1,44 @@
 import fs from "fs";
 
-const sites = JSON.parse(fs.readFileSync("sites.json", "utf-8"));
+const SITES_FILE = process.env.SITES_FILE || "sites.json";
+const STATUS_FILE = process.env.STATUS_FILE || "status.json";
+// Remembers when the last "monitor blocked" Slack heads-up went out.
+const STATE_FILE = process.env.MONITOR_STATE_FILE || "monitor-state.json";
+
+// Responses that mean a firewall or bot protection refused the monitor's
+// request. The site is usually fine for visitors, so these are reported as
+// "blocked" instead of "down".
+const BLOCKED_STATUSES = new Set([401, 403, 429]);
+const BLOCKED_ALERT_INTERVAL_MS = 24 * 60 * 60 * 1000;
+
+const sites = JSON.parse(fs.readFileSync(SITES_FILE, "utf-8"));
 
 let previousResults = [];
 
 try {
-  previousResults = JSON.parse(fs.readFileSync("status.json", "utf-8"));
+  previousResults = JSON.parse(fs.readFileSync(STATUS_FILE, "utf-8"));
 } catch {
   previousResults = [];
+}
+
+let monitorState = {};
+
+try {
+  monitorState = JSON.parse(fs.readFileSync(STATE_FILE, "utf-8"));
+} catch {
+  monitorState = {};
+}
+
+// Best guess at which firewall/CDN answered, from the response headers.
+function detectFirewall(headers) {
+  const server = (headers.get("server") || "").toLowerCase();
+  if (headers.get("cf-ray") || server.includes("cloudflare")) return "Cloudflare";
+  if (headers.get("x-sucuri-id") || server.includes("sucuri")) return "Sucuri";
+  if (server.includes("imunify")) return "Imunify360";
+  if (headers.get("x-iinfo") || (headers.get("x-cdn") || "").toLowerCase().includes("imperva")) return "Imperva";
+  if (server.includes("akamai")) return "Akamai";
+  if (server.includes("bunny")) return "BunnyCDN";
+  return headers.get("server") || null;
 }
 
 async function checkSite(site) {
@@ -41,6 +72,23 @@ async function checkSite(site) {
         statusCode: res.status,
         responseTime,
         error: null,
+        checkedAt: new Date().toISOString(),
+      };
+    }
+
+    const challenged = (res.headers.get("cf-mitigated") || "").toLowerCase() === "challenge";
+    if (BLOCKED_STATUSES.has(res.status) || challenged) {
+      const firewall = detectFirewall(res.headers);
+      return {
+        name: site.name,
+        url: site.url,
+        platform: site.platform,
+        status: "blocked",
+        statusCode: res.status,
+        responseTime,
+        error: `Monitor blocked (HTTP ${res.status}${challenged ? ", bot challenge" : ""}${firewall ? ` by ${firewall}` : ""})`,
+        blockedBy: firewall,
+        server: res.headers.get("server"),
         checkedAt: new Date().toISOString(),
       };
     }
@@ -131,6 +179,38 @@ async function sendSlackRecoveryAlert(recoveredSites) {
   });
 }
 
+async function sendSlackBlockedAlert(blockedSites) {
+  const webhookUrl = process.env.SLACK_WEBHOOK_URL;
+  if (!webhookUrl) return false;
+
+  const byFirewall = {};
+  for (const s of blockedSites) {
+    const key = s.blockedBy ? `HTTP ${s.statusCode} from ${s.blockedBy}` : `HTTP ${s.statusCode}`;
+    (byFirewall[key] ||= []).push(s);
+  }
+  const groups = Object.entries(byFirewall).map(
+    ([reason, list]) => `*${reason}:* ${list.map((s) => s.name).join(", ")}`,
+  );
+
+  const message = {
+    text:
+      `⚠️ *Website Monitor: checks blocked*\n\n` +
+      `${blockedSites.length} site${blockedSites.length > 1 ? "s" : ""} refused the uptime check. ` +
+      `They're probably fine for visitors: this usually means a firewall or bot protection is blocking ` +
+      `the monitor's requests, so these sites can't be monitored until it's allowed through.\n\n` +
+      `${groups.join("\n")}\n\n` +
+      `You won't get another heads-up about blocked checks for 24 hours. ` +
+      `Dashboard: https://lturf.github.io/dsm-status-dashboard/`,
+  };
+
+  const res = await fetch(webhookUrl, {
+    method: "POST",
+    headers: { "Content-Type": "application/json" },
+    body: JSON.stringify(message),
+  });
+  return res.ok;
+}
+
 async function checkInBatches(sites, batchSize = 5) {
   const results = [];
 
@@ -150,11 +230,12 @@ async function main() {
 
   results.forEach((r) => {
     console.log(
-      `${r.status === "up" ? "✅" : "❌"} ${r.name} — ${r.status} ${r.responseTime ? `(${r.responseTime}ms)` : ""}`,
+      `${r.status === "up" ? "✅" : r.status === "blocked" ? "🚫" : "❌"} ${r.name} — ${r.status} ` +
+        `${r.responseTime ? `(${r.responseTime}ms)` : ""}${r.status === "blocked" ? ` ${r.error}` : ""}`,
     );
   });
 
-  fs.writeFileSync("status.json", JSON.stringify(results, null, 2));
+  fs.writeFileSync(STATUS_FILE, JSON.stringify(results, null, 2));
   console.log("status.json updated");
 
   const newlyDownSites = results.filter((site) => {
@@ -179,7 +260,29 @@ async function main() {
     console.log("Slack recovery alert sent");
   }
 
-  if (newlyDownSites.length === 0 && recoveredSites.length === 0) {
+  // Blocked checks: one heads-up at most every 24 hours, however often the block flips on and off.
+  const newlyBlockedSites = results.filter((site) => {
+    const previous = previousResults.find((oldSite) => oldSite.url === site.url);
+
+    return site.status === "blocked" && previous?.status !== "blocked";
+  });
+
+  const lastBlockedAlert = Date.parse(monitorState.lastBlockedAlertAt || 0) || 0;
+  let blockedAlertSent = false;
+
+  if (newlyBlockedSites.length > 0 && Date.now() - lastBlockedAlert >= BLOCKED_ALERT_INTERVAL_MS) {
+    const allBlocked = results.filter((site) => site.status === "blocked");
+    blockedAlertSent = await sendSlackBlockedAlert(allBlocked);
+    if (blockedAlertSent) {
+      monitorState.lastBlockedAlertAt = new Date().toISOString();
+      fs.writeFileSync(STATE_FILE, JSON.stringify(monitorState, null, 2) + "\n");
+      console.log("Slack blocked-check heads-up sent");
+    }
+  } else if (newlyBlockedSites.length > 0) {
+    console.log(`${newlyBlockedSites.length} newly blocked site(s); heads-up already sent in the last 24 hours`);
+  }
+
+  if (newlyDownSites.length === 0 && recoveredSites.length === 0 && newlyBlockedSites.length === 0) {
     console.log("No status changes detected");
   }
 }
