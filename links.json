@@ -1,5 +1,5 @@
 {
-  "checkedAt": "2026-12-26T10:25:52.417Z",
+  "checkedAt": "2026-12-27T10:24:01.507Z",
   "sites": [
     {
       "name": "AgroExpo",
@@ -11,9 +11,9 @@
       "truncated": false,
       "broken": [],
       "missingOnServer": [],
-      "cachedFilesChecked": 246,
-      "durationMs": 45558,
-      "checkedAt": "2026-12-26T10:17:58.932Z"
+      "cachedFilesChecked": 384,
+      "durationMs": 33322,
+      "checkedAt": "2026-12-27T10:17:47.260Z"
     },
     {
       "name": "Apparatus Central Repair",
@@ -25,7 +25,7 @@
       "broken": [],
       "missingOnServer": [],
       "scanError": "Scan blocked by the site (HTTP 403, bot challenge)",
-      "checkedAt": "2026-12-26T10:17:13.569Z"
+      "checkedAt": "2026-12-27T10:17:14.139Z"
     },
     {
       "name": "Apple Barrel Cider Mill",
@@ -37,9 +37,9 @@
       "truncated": false,
       "broken": [],
       "missingOnServer": [],
-      "cachedFilesChecked": 831,
-      "durationMs": 37159,
-      "checkedAt": "2026-12-26T10:17:50.569Z"
+      "cachedFilesChecked": 834,
+      "durationMs": 18959,
+      "checkedAt": "2026-12-27T10:17:32.945Z"
     },
     {
       "name": "Bellingar Packing",
@@ -51,7 +51,7 @@
       "broken": [],
       "missingOnServer": [],
       "scanError": "Scan blocked by the site (HTTP 403, bot challenge)",
-      "checkedAt": "2026-12-26T10:17:59.033Z"
+      "checkedAt": "2026-12-27T10:17:47.362Z"
     },
     {
       "name": "C L Asphalt Maintenance",
@@ -63,7 +63,7 @@
       "broken": [],
       "missingOnServer": [],
       "scanError": "Scan blocked by the site (HTTP 403, bot challenge)",
-      "checkedAt": "2026-12-26T10:17:59.033Z"
+      "checkedAt": "2026-12-27T10:17:47.362Z"
     },
     {
       "name": "Crooked Tine Ranch",
@@ -75,7 +75,7 @@
       "broken": [],
       "missingOnServer": [],
       "scanError": "Scan blocked by the site (HTTP 403, bot challenge)",
-      "checkedAt": "2026-12-26T10:17:59.084Z"
+      "checkedAt": "2026-12-27T10:17:47.363Z"
     },
     {
       "name": "Dave Netti Homes",
@@ -87,9 +87,9 @@
       "truncated": false,
       "broken": [],
       "missingOnServer": [],
-      "cachedFilesChecked": 83,
-      "durationMs": 12350,
-      "checkedAt": "2026-12-26T10:18:11.434Z"
+      "cachedFilesChecked": 348,
+      "durationMs": 17222,
+      "checkedAt": "2026-12-27T10:18:04.585Z"
     },
     {
       "name": "Delight Builder Services",
@@ -101,21 +101,21 @@
       "broken": [],
       "missingOnServer": [],
       "scanError": "Scan blocked by the site (HTTP 403, bot challenge)",
-      "checkedAt": "2026-12-26T10:17:59.187Z"
+      "checkedAt": "2026-12-27T10:17:47.469Z"
     },
     {
       "name": "Delight Remodel & Design",
       "url": "https://delightremodel.com/",
       "platform": "WordPress",
       "pagesScanned": 162,
-      "blockedPages": 59,
-      "linksChecked": 1362,
+      "blockedPages": 61,
+      "linksChecked": 1344,
       "truncated": false,
       "broken": [],
       "missingOnServer": [],
-      "cachedFilesChecked": 936,
-      "durationMs": 84739,
-      "checkedAt": "2026-12-26T10:19:23.824Z"
+      "cachedFilesChecked": 1143,
+      "durationMs": 30469,
+      "checkedAt": "2026-12-27T10:18:17.834Z"
     },
     {
       "name": "Design Squad Media",
@@ -127,9 +127,9 @@
       "truncated": false,
       "broken": [],
       "missingOnServer": [],
-      "cachedFilesChecked": 193,
-      "durationMs": 21338,
-      "checkedAt": "2026-12-26T10:19:45.162Z"
+      "cachedFilesChecked": 192,
+      "durationMs": 8606,
+      "checkedAt": "2026-12-27T10:18:26.441Z"
     },
     {
       "name": "Doerr Real Estate & Management",
@@ -142,8 +142,8 @@
       "broken": [],
       "missingOnServer": [],
       "cachedFilesChecked": 80,
-      "durationMs": 6814,
-      "checkedAt": "2026-12-26T10:19:30.639Z"
+      "durationMs": 5994,
+      "checkedAt": "2026-12-27T10:18:23.830Z"
     },
     {
       "name": "Dynamic Outdoor Services",
@@ -155,7 +155,7 @@
       "broken": [],
       "missingOnServer": [],
       "scanError": "Scan blocked by the site (HTTP 403, bot challenge)",
-      "checkedAt": "2026-12-26T10:19:24.027Z"
+      "checkedAt": "2026-12-27T10:18:17.939Z"
     },
     {
       "name": "Exclusive Physical Therapy",
@@ -168,8 +168,8 @@
       "broken": [],
       "missingOnServer": [],
       "cachedFilesChecked": 207,
-      "durationMs": 19146,
-      "checkedAt": "2026-12-26T10:20:04.309Z"
+      "durationMs": 7370,
+      "checkedAt": "2026-12-27T10:18:33.811Z"
     },
     {
       "name": "FaithWorks CNA Academy",
@@ -181,9 +181,9 @@
       "truncated": false,
       "broken": [],
       "missingOnServer": [],
-      "cachedFilesChecked": 50,
-      "durationMs": 6594,
-      "checkedAt": "2026-12-26T10:19:51.757Z"
+      "cachedFilesChecked": 17,
+      "durationMs": 2791,
+      "checkedAt": "2026-12-27T10:18:29.233Z"
     },
     {
       "name": "Herald Health",
@@ -195,21 +195,21 @@
       "broken": [],
       "missingOnServer": [],
       "scanError": "Scan blocked by the site (HTTP 403, bot challenge)",
-      "checkedAt": "2026-12-26T10:19:45.367Z"
+      "checkedAt": "2026-12-27T10:18:26.599Z"
     },
     {
       "name": "K Fedewa",
       "url": "https://kfedewabuilders.com/",
       "platform": "WordPress",
-      "pagesScanned": 167,
-      "blockedPages": 63,
-      "linksChecked": 2000,
+      "pagesScanned": 157,
+      "blockedPages": 55,
+      "linksChecked": 2048,
       "truncated": false,
       "broken": [],
       "missingOnServer": [],
-      "cachedFilesChecked": 1831,
-      "durationMs": 260014,
-      "checkedAt": "2026-12-26T10:24:24.323Z"
+      "cachedFilesChecked": 1839,
+      "durationMs": 275517,
+      "checkedAt": "2026-12-27T10:23:09.329Z"
     },
     {
       "name": "Looking Glass Brewing Company",
@@ -221,7 +221,7 @@
       "broken": [],
       "missingOnServer": [],
       "scanError": "Scan blocked by the site (HTTP 403, bot challenge)",
-      "checkedAt": "2026-12-26T10:20:04.411Z"
+      "checkedAt": "2026-12-27T10:18:33.913Z"
     },
     {
       "name": "Mid-America Solar",
@@ -234,8 +234,8 @@
       "broken": [],
       "missingOnServer": [],
       "cachedFilesChecked": 155,
-      "durationMs": 14983,
-      "checkedAt": "2026-12-26T10:20:19.294Z"
+      "durationMs": 6307,
+      "checkedAt": "2026-12-27T10:18:40.120Z"
     },
     {
       "name": "Monroe Asphalt Company",
@@ -247,7 +247,7 @@
       "broken": [],
       "missingOnServer": [],
       "scanError": "Scan blocked by the site (HTTP 403, bot challenge)",
-      "checkedAt": "2026-12-26T10:24:24.425Z"
+      "checkedAt": "2026-12-27T10:23:09.430Z"
     },
     {
       "name": "MorrisCRM",
@@ -259,7 +259,7 @@
       "broken": [],
       "missingOnServer": [],
       "scanError": "Scan blocked by the site (HTTP 403, bot challenge)",
-      "checkedAt": "2026-12-26T10:24:24.427Z"
+      "checkedAt": "2026-12-27T10:23:09.430Z"
     },
     {
       "name": "Mr. Asphalt",
@@ -271,21 +271,21 @@
       "broken": [],
       "missingOnServer": [],
       "scanError": "Scan blocked by the site (HTTP 403, bot challenge)",
-      "checkedAt": "2026-12-26T10:24:24.477Z"
+      "checkedAt": "2026-12-27T10:23:09.430Z"
     },
     {
       "name": "Northwoods Whitetails",
       "url": "https://www.northwoodswhitetails.com/",
       "platform": "Shopify",
-      "pagesScanned": 89,
+      "pagesScanned": 90,
       "blockedPages": 0,
-      "linksChecked": 704,
+      "linksChecked": 705,
       "truncated": false,
       "broken": [],
       "missingOnServer": [],
-      "cachedFilesChecked": 610,
-      "durationMs": 30672,
-      "checkedAt": "2026-12-26T10:24:55.149Z"
+      "cachedFilesChecked": 612,
+      "durationMs": 13627,
+      "checkedAt": "2026-12-27T10:23:23.057Z"
     },
     {
       "name": "O'Connell Recruiting",
@@ -297,7 +297,7 @@
       "broken": [],
       "missingOnServer": [],
       "scanError": "Scan blocked by the site (HTTP 403, bot challenge)",
-      "checkedAt": "2026-12-26T10:24:24.628Z"
+      "checkedAt": "2026-12-27T10:23:09.532Z"
     },
     {
       "name": "Olympian Tool",
@@ -310,8 +310,8 @@
       "broken": [],
       "missingOnServer": [],
       "cachedFilesChecked": 82,
-      "durationMs": 13606,
-      "checkedAt": "2026-12-26T10:24:38.084Z"
+      "durationMs": 3920,
+      "checkedAt": "2026-12-27T10:23:13.352Z"
     },
     {
       "name": "Open Door Real Estate & Management",
@@ -324,8 +324,8 @@
       "broken": [],
       "missingOnServer": [],
       "cachedFilesChecked": 59,
-      "durationMs": 5900,
-      "checkedAt": "2026-12-26T10:25:01.049Z"
+      "durationMs": 4443,
+      "checkedAt": "2026-12-27T10:23:27.500Z"
     },
     {
       "name": "Premier Pavements",
@@ -337,7 +337,7 @@
       "broken": [],
       "missingOnServer": [],
       "scanError": "Scan blocked by the site (HTTP 403, bot challenge)",
-      "checkedAt": "2026-12-26T10:24:55.303Z"
+      "checkedAt": "2026-12-27T10:23:23.108Z"
     },
     {
       "name": "Quality Solar",
@@ -349,9 +349,9 @@
       "truncated": false,
       "broken": [],
       "missingOnServer": [],
-      "cachedFilesChecked": 62,
-      "durationMs": 7983,
-      "checkedAt": "2026-12-26T10:25:03.133Z"
+      "cachedFilesChecked": 61,
+      "durationMs": 4083,
+      "checkedAt": "2026-12-27T10:23:27.141Z"
     },
     {
       "name": "Redwing Car Wash",
@@ -363,7 +363,7 @@
       "broken": [],
       "missingOnServer": [],
       "scanError": "Scan blocked by the site (HTTP 403, bot challenge)",
-      "checkedAt": "2026-12-26T10:25:03.285Z"
+      "checkedAt": "2026-12-27T10:23:27.601Z"
     },
     {
       "name": "RSI Home Improvement",
@@ -375,7 +375,7 @@
       "broken": [],
       "missingOnServer": [],
       "scanError": "Scan blocked by the site (HTTP 403, bot challenge)",
-      "checkedAt": "2026-12-26T10:25:03.336Z"
+      "checkedAt": "2026-12-27T10:23:27.601Z"
     },
     {
       "name": "Saylor-Beall",
@@ -388,8 +388,8 @@
       "broken": [],
       "missingOnServer": [],
       "cachedFilesChecked": 0,
-      "durationMs": 16774,
-      "checkedAt": "2026-12-26T10:25:19.909Z"
+      "durationMs": 6164,
+      "checkedAt": "2026-12-27T10:23:33.665Z"
     },
     {
       "name": "Schneider Concrete",
@@ -401,7 +401,7 @@
       "broken": [],
       "missingOnServer": [],
       "scanError": "Scan blocked by the site (HTTP 403, bot challenge)",
-      "checkedAt": "2026-12-26T10:25:20.061Z"
+      "checkedAt": "2026-12-27T10:23:33.716Z"
     },
     {
       "name": "Somerset Painting & Home Improvements",
@@ -413,9 +413,9 @@
       "truncated": false,
       "broken": [],
       "missingOnServer": [],
-      "cachedFilesChecked": 47,
-      "durationMs": 23832,
-      "checkedAt": "2026-12-26T10:25:43.742Z"
+      "cachedFilesChecked": 33,
+      "durationMs": 22578,
+      "checkedAt": "2026-12-27T10:23:56.243Z"
     },
     {
       "name": "Stripe King",
@@ -427,7 +427,7 @@
       "broken": [],
       "missingOnServer": [],
       "scanError": "Scan blocked by the site (HTTP 403, bot challenge)",
-      "checkedAt": "2026-12-26T10:25:20.113Z"
+      "checkedAt": "2026-12-27T10:23:33.768Z"
     },
     {
       "name": "United Solar Solutions",
@@ -439,9 +439,9 @@
       "truncated": false,
       "broken": [],
       "missingOnServer": [],
-      "cachedFilesChecked": 10,
-      "durationMs": 4025,
-      "checkedAt": "2026-12-26T10:25:47.767Z"
+      "cachedFilesChecked": 53,
+      "durationMs": 5264,
+      "checkedAt": "2026-12-27T10:24:01.507Z"
     },
     {
       "name": "West Property Services",
@@ -453,9 +453,9 @@
       "truncated": false,
       "broken": [],
       "missingOnServer": [],
-      "cachedFilesChecked": 93,
-      "durationMs": 8674,
-      "checkedAt": "2026-12-26T10:25:52.417Z"
+      "cachedFilesChecked": 92,
+      "durationMs": 4332,
+      "checkedAt": "2026-12-27T10:24:00.576Z"
     }
   ]
 }
