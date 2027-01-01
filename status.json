@@ -5,9 +5,9 @@
     "platform": "WordPress",
     "status": "up",
     "statusCode": 200,
-    "responseTime": 390,
+    "responseTime": 282,
     "error": null,
-    "checkedAt": "2027-01-01T19:20:18.155Z"
+    "checkedAt": "2027-01-01T19:30:42.158Z"
   },
   {
     "name": "Apparatus Central Repair",
@@ -15,11 +15,11 @@
     "platform": "MorrisCRM",
     "status": "blocked",
     "statusCode": 403,
-    "responseTime": 191,
+    "responseTime": 168,
     "error": "Monitor blocked (HTTP 403, bot challenge by Cloudflare)",
     "blockedBy": "Cloudflare",
     "server": "cloudflare",
-    "checkedAt": "2027-01-01T19:20:18.143Z"
+    "checkedAt": "2027-01-01T19:30:42.154Z"
   },
   {
     "name": "Apple Barrel Cider Mill",
@@ -27,9 +27,9 @@
     "platform": "Shopify",
     "status": "up",
     "statusCode": 200,
-    "responseTime": 367,
+    "responseTime": 286,
     "error": null,
-    "checkedAt": "2027-01-01T19:20:18.298Z"
+    "checkedAt": "2027-01-01T19:30:42.272Z"
   },
   {
     "name": "Bellingar Packing",
@@ -37,11 +37,11 @@
     "platform": "MorrisCRM",
     "status": "blocked",
     "statusCode": 403,
-    "responseTime": 229,
+    "responseTime": 225,
     "error": "Monitor blocked (HTTP 403, bot challenge by Cloudflare)",
     "blockedBy": "Cloudflare",
     "server": "cloudflare",
-    "checkedAt": "2027-01-01T19:20:18.150Z"
+    "checkedAt": "2027-01-01T19:30:42.207Z"
   },
   {
     "name": "C L Asphalt Maintenance",
@@ -49,11 +49,11 @@
     "platform": "MorrisCRM",
     "status": "blocked",
     "statusCode": 403,
-    "responseTime": 226,
+    "responseTime": 220,
     "error": "Monitor blocked (HTTP 403, bot challenge by Cloudflare)",
     "blockedBy": "Cloudflare",
     "server": "cloudflare",
-    "checkedAt": "2027-01-01T19:20:18.149Z"
+    "checkedAt": "2027-01-01T19:30:42.203Z"
   },
   {
     "name": "Crooked Tine Ranch",
@@ -61,11 +61,11 @@
     "platform": "MorrisCRM",
     "status": "blocked",
     "statusCode": 403,
-    "responseTime": 69,
+    "responseTime": 93,
     "error": "Monitor blocked (HTTP 403, bot challenge by Cloudflare)",
     "blockedBy": "Cloudflare",
     "server": "cloudflare",
-    "checkedAt": "2027-01-01T19:20:18.369Z"
+    "checkedAt": "2027-01-01T19:30:42.366Z"
   },
   {
     "name": "Dave Netti Homes",
@@ -73,9 +73,9 @@
     "platform": "WordPress",
     "status": "up",
     "statusCode": 200,
-    "responseTime": 71,
+    "responseTime": 120,
     "error": null,
-    "checkedAt": "2027-01-01T19:20:18.379Z"
+    "checkedAt": "2027-01-01T19:30:42.399Z"
   },
   {
     "name": "Delight Builder Services",
@@ -83,11 +83,11 @@
     "platform": "MorrisCRM",
     "status": "blocked",
     "statusCode": 403,
-    "responseTime": 87,
+    "responseTime": 136,
     "error": "Monitor blocked (HTTP 403, bot challenge by Cloudflare)",
     "blockedBy": "Cloudflare",
     "server": "cloudflare",
-    "checkedAt": "2027-01-01T19:20:18.388Z"
+    "checkedAt": "2027-01-01T19:30:42.410Z"
   },
   {
     "name": "Delight Remodel & Design",
@@ -95,9 +95,9 @@
     "platform": "WordPress",
     "status": "up",
     "statusCode": 200,
-    "responseTime": 134,
+    "responseTime": 174,
     "error": null,
-    "checkedAt": "2027-01-01T19:20:18.439Z"
+    "checkedAt": "2027-01-01T19:30:42.451Z"
   },
   {
     "name": "Design Squad Media",
@@ -105,9 +105,9 @@
     "platform": "WordPress",
     "status": "up",
     "statusCode": 200,
-    "responseTime": 117,
+    "responseTime": 184,
     "error": null,
-    "checkedAt": "2027-01-01T19:20:18.431Z"
+    "checkedAt": "2027-01-01T19:30:42.471Z"
   },
   {
     "name": "Doerr Real Estate & Management",
@@ -115,9 +115,9 @@
     "platform": "WordPress",
     "status": "up",
     "statusCode": 200,
-    "responseTime": 1787,
+    "responseTime": 1898,
     "error": null,
-    "checkedAt": "2027-01-01T19:20:20.231Z"
+    "checkedAt": "2027-01-01T19:30:44.372Z"
   },
   {
     "name": "Dynamic Outdoor Services",
@@ -125,11 +125,11 @@
     "platform": "MorrisCRM",
     "status": "blocked",
     "statusCode": 403,
-    "responseTime": 74,
+    "responseTime": 92,
     "error": "Monitor blocked (HTTP 403, bot challenge by Cloudflare)",
     "blockedBy": "Cloudflare",
     "server": "cloudflare",
-    "checkedAt": "2027-01-01T19:20:18.515Z"
+    "checkedAt": "2027-01-01T19:30:42.565Z"
   },
   {
     "name": "Exclusive Physical Therapy",
@@ -137,9 +137,9 @@
     "platform": "WordPress",
     "status": "up",
     "statusCode": 200,
-    "responseTime": 314,
+    "responseTime": 171,
     "error": null,
-    "checkedAt": "2027-01-01T19:20:18.760Z"
+    "checkedAt": "2027-01-01T19:30:42.646Z"
   },
   {
     "name": "FaithWorks CNA Academy",
@@ -147,9 +147,9 @@
     "platform": "WordPress",
     "status": "up",
     "statusCode": 200,
-    "responseTime": 134,
+    "responseTime": 217,
     "error": null,
-    "checkedAt": "2027-01-01T19:20:18.582Z"
+    "checkedAt": "2027-01-01T19:30:42.695Z"
   },
   {
     "name": "Herald Health",
@@ -157,11 +157,11 @@
     "platform": "MorrisCRM",
     "status": "blocked",
     "statusCode": 403,
-    "responseTime": 109,
+    "responseTime": 197,
     "error": "Monitor blocked (HTTP 403, bot challenge by Cloudflare)",
     "blockedBy": "Cloudflare",
     "server": "cloudflare",
-    "checkedAt": "2027-01-01T19:20:18.552Z"
+    "checkedAt": "2027-01-01T19:30:42.671Z"
   },
   {
     "name": "K Fedewa",
@@ -169,9 +169,9 @@
     "platform": "WordPress",
     "status": "up",
     "statusCode": 200,
-    "responseTime": 76,
+    "responseTime": 150,
     "error": null,
-    "checkedAt": "2027-01-01T19:20:20.310Z"
+    "checkedAt": "2027-01-01T19:30:44.523Z"
   },
   {
     "name": "Looking Glass Brewing Company",
@@ -179,11 +179,11 @@
     "platform": "MorrisCRM",
     "status": "blocked",
     "statusCode": 403,
-    "responseTime": 49,
+    "responseTime": 64,
     "error": "Monitor blocked (HTTP 403, bot challenge by Cloudflare)",
     "blockedBy": "Cloudflare",
     "server": "cloudflare",
-    "checkedAt": "2027-01-01T19:20:20.282Z"
+    "checkedAt": "2027-01-01T19:30:44.436Z"
   },
   {
     "name": "Mid-America Solar",
@@ -191,9 +191,9 @@
     "platform": "WordPress",
     "status": "up",
     "statusCode": 200,
-    "responseTime": 109,
+    "responseTime": 115,
     "error": null,
-    "checkedAt": "2027-01-01T19:20:20.345Z"
+    "checkedAt": "2027-01-01T19:30:44.491Z"
   },
   {
     "name": "Monroe Asphalt Company",
@@ -201,11 +201,11 @@
     "platform": "MorrisCRM",
     "status": "blocked",
     "statusCode": 403,
-    "responseTime": 96,
+    "responseTime": 175,
     "error": "Monitor blocked (HTTP 403, bot challenge by Cloudflare)",
     "blockedBy": "Cloudflare",
     "server": "cloudflare",
-    "checkedAt": "2027-01-01T19:20:20.330Z"
+    "checkedAt": "2027-01-01T19:30:44.549Z"
   },
   {
     "name": "MorrisCRM",
@@ -213,11 +213,11 @@
     "platform": "MorrisCRM",
     "status": "blocked",
     "statusCode": 403,
-    "responseTime": 114,
+    "responseTime": 187,
     "error": "Monitor blocked (HTTP 403, bot challenge by Cloudflare)",
     "blockedBy": "Cloudflare",
     "server": "cloudflare",
-    "checkedAt": "2027-01-01T19:20:20.348Z"
+    "checkedAt": "2027-01-01T19:30:44.562Z"
   },
   {
     "name": "Mr. Asphalt",
@@ -225,11 +225,11 @@
     "platform": "MorrisCRM",
     "status": "blocked",
     "statusCode": 403,
-    "responseTime": 80,
+    "responseTime": 70,
     "error": "Monitor blocked (HTTP 403, bot challenge by Cloudflare)",
     "blockedBy": "Cloudflare",
     "server": "cloudflare",
-    "checkedAt": "2027-01-01T19:20:20.428Z"
+    "checkedAt": "2027-01-01T19:30:44.632Z"
   },
   {
     "name": "Northwoods Whitetails",
@@ -237,9 +237,9 @@
     "platform": "Shopify",
     "status": "up",
     "statusCode": 200,
-    "responseTime": 409,
+    "responseTime": 304,
     "error": null,
-    "checkedAt": "2027-01-01T19:20:20.769Z"
+    "checkedAt": "2027-01-01T19:30:44.878Z"
   },
   {
     "name": "O'Connell Recruiting",
@@ -247,11 +247,11 @@
     "platform": "MorrisCRM",
     "status": "blocked",
     "statusCode": 403,
-    "responseTime": 113,
+    "responseTime": 153,
     "error": "Monitor blocked (HTTP 403, bot challenge by Cloudflare)",
     "blockedBy": "Cloudflare",
     "server": "cloudflare",
-    "checkedAt": "2027-01-01T19:20:20.464Z"
+    "checkedAt": "2027-01-01T19:30:44.716Z"
   },
   {
     "name": "Olympian Tool",
@@ -259,9 +259,9 @@
     "platform": "WordPress",
     "status": "up",
     "statusCode": 200,
-    "responseTime": 105,
+    "responseTime": 170,
     "error": null,
-    "checkedAt": "2027-01-01T19:20:20.460Z"
+    "checkedAt": "2027-01-01T19:30:44.735Z"
   },
   {
     "name": "Open Door Real Estate & Management",
@@ -269,9 +269,9 @@
     "platform": "WordPress",
     "status": "up",
     "statusCode": 200,
-    "responseTime": 184,
+    "responseTime": 234,
     "error": null,
-    "checkedAt": "2027-01-01T19:20:20.538Z"
+    "checkedAt": "2027-01-01T19:30:44.800Z"
   },
   {
     "name": "Premier Pavements",
@@ -279,11 +279,11 @@
     "platform": "MorrisCRM",
     "status": "blocked",
     "statusCode": 403,
-    "responseTime": 101,
+    "responseTime": 97,
     "error": "Monitor blocked (HTTP 403, bot challenge by Cloudflare)",
     "blockedBy": "Cloudflare",
     "server": "cloudflare",
-    "checkedAt": "2027-01-01T19:20:20.871Z"
+    "checkedAt": "2027-01-01T19:30:44.976Z"
   },
   {
     "name": "Quality Solar",
@@ -291,9 +291,9 @@
     "platform": "WordPress",
     "status": "up",
     "statusCode": 200,
-    "responseTime": 111,
+    "responseTime": 81,
     "error": null,
-    "checkedAt": "2027-01-01T19:20:20.886Z"
+    "checkedAt": "2027-01-01T19:30:44.966Z"
   },
   {
     "name": "Redwing Car Wash",
@@ -301,11 +301,11 @@
     "platform": "MorrisCRM",
     "status": "blocked",
     "statusCode": 403,
-    "responseTime": 133,
+    "responseTime": 131,
     "error": "Monitor blocked (HTTP 403, bot challenge by Cloudflare)",
     "blockedBy": "Cloudflare",
     "server": "cloudflare",
-    "checkedAt": "2027-01-01T19:20:20.907Z"
+    "checkedAt": "2027-01-01T19:30:45.011Z"
   },
   {
     "name": "RSI Home Improvement",
@@ -313,11 +313,11 @@
     "platform": "MorrisCRM",
     "status": "blocked",
     "statusCode": 403,
-    "responseTime": 143,
+    "responseTime": 178,
     "error": "Monitor blocked (HTTP 403, bot challenge by Cloudflare)",
     "blockedBy": "Cloudflare",
     "server": "cloudflare",
-    "checkedAt": "2027-01-01T19:20:20.915Z"
+    "checkedAt": "2027-01-01T19:30:45.057Z"
   },
   {
     "name": "Saylor-Beall",
@@ -325,9 +325,9 @@
     "platform": "WordPress",
     "status": "up",
     "statusCode": 200,
-    "responseTime": 1458,
+    "responseTime": 493,
     "error": null,
-    "checkedAt": "2027-01-01T19:20:22.286Z"
+    "checkedAt": "2027-01-01T19:30:45.373Z"
   },
   {
     "name": "Schneider Concrete",
@@ -335,11 +335,11 @@
     "platform": "MorrisCRM",
     "status": "blocked",
     "statusCode": 403,
-    "responseTime": 49,
+    "responseTime": 92,
     "error": "Monitor blocked (HTTP 403, bot challenge by Cloudflare)",
     "blockedBy": "Cloudflare",
     "server": "cloudflare",
-    "checkedAt": "2027-01-01T19:20:22.336Z"
+    "checkedAt": "2027-01-01T19:30:45.466Z"
   },
   {
     "name": "Somerset Painting & Home Improvements",
@@ -347,9 +347,9 @@
     "platform": "WordPress",
     "status": "up",
     "statusCode": 200,
-    "responseTime": 108,
+    "responseTime": 85,
     "error": null,
-    "checkedAt": "2027-01-01T19:20:22.400Z"
+    "checkedAt": "2027-01-01T19:30:45.460Z"
   },
   {
     "name": "Stripe King",
@@ -357,11 +357,11 @@
     "platform": "MorrisCRM",
     "status": "blocked",
     "statusCode": 403,
-    "responseTime": 72,
+    "responseTime": 115,
     "error": "Monitor blocked (HTTP 403, bot challenge by Cloudflare)",
     "blockedBy": "Cloudflare",
     "server": "cloudflare",
-    "checkedAt": "2027-01-01T19:20:22.360Z"
+    "checkedAt": "2027-01-01T19:30:45.489Z"
   },
   {
     "name": "United Solar Solutions",
@@ -369,9 +369,9 @@
     "platform": "WordPress",
     "status": "up",
     "statusCode": 200,
-    "responseTime": 134,
+    "responseTime": 136,
     "error": null,
-    "checkedAt": "2027-01-01T19:20:22.429Z"
+    "checkedAt": "2027-01-01T19:30:45.514Z"
   },
   {
     "name": "West Property Services",
@@ -379,8 +379,8 @@
     "platform": "WordPress",
     "status": "up",
     "statusCode": 200,
-    "responseTime": 115,
+    "responseTime": 193,
     "error": null,
-    "checkedAt": "2027-01-01T19:20:22.411Z"
+    "checkedAt": "2027-01-01T19:30:45.570Z"
   }
 ]
